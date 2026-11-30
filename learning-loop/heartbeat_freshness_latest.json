@@ -1,94 +1,94 @@
 {
   "components": [
     {
-      "age_seconds": 300.150348,
+      "age_seconds": 178.117651,
       "component": "crypto-monitor",
-      "last_seen_iso": "2026-11-29T13:36:35.565682+00:00",
+      "last_seen_iso": "2026-11-30T15:56:36.720115+00:00",
       "status": "FRESH",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 301.339991,
+      "age_seconds": 774.66159,
       "component": "defense-monitor",
-      "last_seen_iso": "2026-11-29T13:36:34.376039+00:00",
+      "last_seen_iso": "2026-11-30T15:46:40.176176+00:00",
       "status": "FRESH",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 272.393902,
+      "age_seconds": 148.945618,
       "component": "twitter-monitor",
-      "last_seen_iso": "2026-11-29T13:37:03.322128+00:00",
+      "last_seen_iso": "2026-11-30T15:57:05.892148+00:00",
       "status": "FRESH",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 122309.077832,
+      "age_seconds": null,
       "component": "reddit-monitor",
-      "last_seen_iso": "2026-11-28T03:43:06.638198+00:00",
-      "status": "STALE",
-      "threshold_seconds": 86400
+      "last_seen_iso": null,
+      "status": "MISSING",
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 602.944815,
+      "age_seconds": 769.436986,
       "component": "geo-monitor",
-      "last_seen_iso": "2026-11-29T13:31:32.771215+00:00",
+      "last_seen_iso": "2026-11-30T15:46:45.400780+00:00",
       "status": "FRESH",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 4129.270861,
+      "age_seconds": 9707.320932,
       "component": "politician-monitor",
-      "last_seen_iso": "2026-11-29T12:32:46.445169+00:00",
-      "status": "FRESH",
-      "threshold_seconds": 86400
+      "last_seen_iso": "2026-11-30T13:17:47.516834+00:00",
+      "status": "STALE",
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 143598.230173,
+      "age_seconds": 162.223027,
       "component": "options-monitor",
-      "last_seen_iso": "2026-11-27T21:48:17.485857+00:00",
-      "status": "STALE",
-      "threshold_seconds": 86400
+      "last_seen_iso": "2026-11-30T15:56:52.614739+00:00",
+      "status": "FRESH",
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 300.781159,
+      "age_seconds": 169.790075,
       "component": "options-exit-monitor",
-      "last_seen_iso": "2026-11-29T13:36:34.934871+00:00",
+      "last_seen_iso": "2026-11-30T15:56:45.047691+00:00",
       "status": "FRESH",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 143529.911324,
+      "age_seconds": 454.194968,
       "component": "price-monitor",
-      "last_seen_iso": "2026-11-27T21:49:25.804706+00:00",
-      "status": "STALE",
-      "threshold_seconds": 86400
+      "last_seen_iso": "2026-11-30T15:52:00.642798+00:00",
+      "status": "FRESH",
+      "threshold_seconds": 7200
     },
     {
-      "age_seconds": 289.731533,
+      "age_seconds": 169.770404,
       "component": "exit-monitor",
-      "last_seen_iso": "2026-11-29T13:36:45.984497+00:00",
+      "last_seen_iso": "2026-11-30T15:56:45.067362+00:00",
       "status": "FRESH",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     },
     {
       "age_seconds": null,
       "component": "incident-pattern-detector",
       "last_seen_iso": null,
       "status": "MISSING",
-      "threshold_seconds": 86400
+      "threshold_seconds": 7200
     }
   ],
-  "exit_code": 2,
-  "generated_at_iso": "2026-11-29T13:41:35.716030+00:00",
-  "market_open": false,
-  "market_reason": "weekend",
+  "exit_code": 3,
+  "generated_at_iso": "2026-11-30T15:59:34.837766+00:00",
+  "market_open": true,
+  "market_reason": "open",
   "summary": {
-    "fresh": 7,
-    "missing": 1,
-    "stale": 3,
+    "fresh": 8,
+    "missing": 2,
+    "stale": 1,
     "total": 11
   },
-  "threshold_seconds": 86400,
+  "threshold_seconds": 7200,
   "thresholds": {
     "market_session_stale_seconds": 7200,
     "non_market_stale_seconds": 86400
