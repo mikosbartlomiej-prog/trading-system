@@ -24,6 +24,12 @@
       "last_seen_iso": "2026-11-30T09:41:39.374141+00:00",
       "last_status": "ok",
       "pings_today": 3
+    },
+    "twitter-monitor": {
+      "last_message": "",
+      "last_seen_iso": "2026-11-30T09:46:53.683739+00:00",
+      "last_status": "ok",
+      "pings_today": 1
     }
   },
   "intraday_governor": {
