@@ -1,11 +1,11 @@
 # Near-Miss Status (v3.24.0)
 
-**Generated:** `2026-11-30T15:59:35.703716+00:00`
-**As of:** `2026-11-30T15:59:35.583451+00:00`
-**Git HEAD:** `19bef0dd6217eadae132a18c7bcc3ba7f192e960`
+**Generated:** `2026-12-01T22:59:36.024302+00:00`
+**As of:** `2026-12-01T22:59:35.879662+00:00`
+**Git HEAD:** `d73206f59eb1863ebd08fe9cffc71093596a3cbc`
 **Window:** last 7 days
 **Tracker version:** `v3.24.0`
-**Total rows ingested:** `24563`
+**Total rows ingested:** `24233`
 
 ## Operator-review flagged pairs
 
@@ -20,8 +20,8 @@
 
 | Strategy | Metric | Sample | p95 |dist| | Median |threshold| | Ratio | Advisory |
 |---|---|---|---|---|---|---|
-| `crypto-momentum` | `rsi` | 22505 | 8.6 | 60.0 | 14.3% | no |
-| `crypto-oversold-bounce` | `rsi` | 1626 | 4.210526 | 30.0 | 14.0% | no |
+| `crypto-momentum` | `rsi` | 22178 | 8.6 | 60.0 | 14.3% | no |
+| `crypto-oversold-bounce` | `rsi` | 1623 | 4.210526 | 30.0 | 14.0% | no |
 | `overbought-short` | `rsi` | 432 | 10.585278 | 72.0 | 14.7% | no |
 
 ## Safety contract
