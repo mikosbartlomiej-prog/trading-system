@@ -1,5 +1,5 @@
 {
-  "_last_writer": "heartbeat",
+  "_last_writer": "llm-availability",
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
@@ -85,6 +85,20 @@
     "session_start_equity": 90504.88,
     "state_entered_at": "2026-12-01T00:01:06.425807+00:00",
     "top_giveback_symbols": []
+  },
+  "llm_availability": {
+    "actions_enqueued_this_run": [],
+    "consecutive_failures": 1,
+    "history": [
+      {
+        "at": "2026-12-01T09:39:03.468268+00:00",
+        "reason": "senior_pm_unavailable",
+        "success": false
+      }
+    ],
+    "last_reason": "senior_pm_unavailable",
+    "last_run_at": "2026-12-01T09:39:03.468268+00:00",
+    "last_success": false
   },
   "pre_open_plan": {
     "confidence_caps_per_strategy": {},
@@ -1051,13 +1065,15 @@
   },
   "routine_budget": {
     "by_routine": {
-      "crypto-curator": 4
+      "crypto-curator": 4,
+      "daily-learning-pm": 1
     },
     "by_tier": {
+      "P0_essential": 1,
       "P2_optional": 4
     },
     "date": "2026-12-01",
-    "last_updated": "2026-12-01T07:16:19.916645+00:00",
-    "total": 4
+    "last_updated": "2026-12-01T09:39:03.127172+00:00",
+    "total": 5
   }
 }

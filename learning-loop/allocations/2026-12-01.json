@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:39:03Z",
+  "version": "1.0",
+  "config": {
+    "target_invested_ratio": 1.0,
+    "min_invested_ratio": 0.98,
+    "auto_execute": true
+  },
+  "account_equity": 90504.88,
+  "portfolio_value": 90504.88,
+  "cash": 316767.08,
+  "buying_power": 362019.52,
+  "account_blocked": false,
+  "trading_blocked": false,
+  "current_positions": [],
+  "invested_ratio_before": 0.0,
+  "pdt_mode": "OK",
+  "pdt_dt_remaining": 3,
+  "pdt_dt_count": 0,
+  "pdt_intent_for_buys": "swing",
+  "defensive_mode_active": false,
+  "kill_switch_armed": false,
+  "market_regime": "NEUTRAL",
+  "regime_source": "auto",
+  "allowed_buckets": [
+    "ai_nasdaq_semis",
+    "software_quality",
+    "inflation_energy",
+    "crypto"
+  ],
+  "regime_size_mult": 0.7,
+  "scored_universe": [
+    {
+      "ticker": "PANW",
+      "score": 0.655,
+      "components": {
+        "momentum_5d": 0.877,
+        "momentum_10d": 0.761,
+        "momentum_20d": 0.206,
+        "relative_strength": 0.752,
+        "volume_expansion": -0.036,
+        "breakout_flag": 1.0,
+        "trend_filter": 0.0,
+        "volatility_penalty": -1.0
+      },
+      "atr_pct": 0.0645,
+      "tradeable": true,
+      "reason": "long_setup: mom20=+10.3%, RS=+15.0%, breakout, noise (ATR 6.4%)",
+      "bucket": "software_quality"
+    },
+    {
+      "ticker": "TSLA",
+      "score": 0.478,
+      "components": {
+        "momentum_5d": 0.971,
+        "momentum_10d": 0.179,
+        "momentum_20d": 0.068,
+        "relative_strength": 0.406,
+        "volume_expansion": 0.061,
+        "breakout_flag": 1.0,
+        "trend_filter": 1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0508,
+      "tradeable": true,
+      "reason": "long_setup: RS=+8.1%, breakout, uptrend",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "GOOGL",
+      "score": 0.387,
+      "components": {
+        "momentum_5d": 0.551,
+        "momentum_10d": -0.009,
+        "momentum_20d": 0.107,
+        "relative_strength": 0.503,
+        "volume_expansion": 0.183,
+        "breakout_flag": 1.0,
+        "trend_filter": 0.0,
+        "volatility_penalty": -0.87
+      },
+      "atr_pct": 0.0435,
+      "tradeable": true,
+      "reason": "long_setup: mom20=+5.4%, RS=+10.1%, breakout, noise (ATR 4.3%)",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "AMZN",
+      "score": 0.252,
+      "components": {
+        "momentum_5d": 0.223,
+        "momentum_10d": -0.095,
+        "momentum_20d": 0.148,
+        "relative_strength": 0.605,
+        "volume_expansion": -0.171,
+        "breakout_flag": 1.0,
+        "trend_filter": 0.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.039,
+      "tradeable": false,
+      "reason": "long_setup: mom20=+7.4%, RS=+12.1%, breakout",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "META",
+      "score": 0.192,
+      "components": {
+        "momentum_5d": 0.635,
+        "momentum_10d": -0.044,
+        "momentum_20d": 0.057,
+        "relative_strength": 0.379,
+        "volume_expansion": -0.106,
+        "breakout_flag": 0.0,
+        "trend_filter": 0.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0378,
+      "tradeable": false,
+      "reason": "long_setup: RS=+7.6%",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "CRWD",
+      "score": 0.178,
+      "components": {
+        "momentum_5d": 0.124,
+        "momentum_10d": 0.114,
+        "momentum_20d": -0.121,
+        "relative_strength": -0.068,
+        "volume_expansion": 0.125,
+        "breakout_flag": 1.0,
+        "trend_filter": 0.0,
+        "volatility_penalty": -1.0
+      },
+      "atr_pct": 0.0661,
+      "tradeable": false,
+      "reason": "long_setup: mom20=-6.1%, breakout, noise (ATR 6.6%)",
+      "bucket": "software_quality"
+    },
+    {
+      "ticker": "AAPL",
+      "score": 0.149,
+      "components": {
+        "momentum_5d": 0.134,
+        "momentum_10d": -0.032,
+        "momentum_20d": 0.045,
+        "relative_strength": 0.349,
+        "volume_expansion": 0.019,
+        "breakout_flag": 0.0,
+        "trend_filter": 1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0213,
+      "tradeable": false,
+      "reason": "long_setup: RS=+7.0%, uptrend",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "AVGO",
+      "score": 0.106,
+      "components": {
+        "momentum_5d": 0.333,
+        "momentum_10d": -0.192,
+        "momentum_20d": -0.01,
+        "relative_strength": 0.21,
+        "volume_expansion": -0.119,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0656,
+      "tradeable": false,
+      "reason": "long_setup: RS=+4.2%, breakout, downtrend",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "QQQ",
+      "score": 0.083,
+      "components": {
+        "momentum_5d": 0.396,
+        "momentum_10d": -0.097,
+        "momentum_20d": -0.094,
+        "relative_strength": 0.0,
+        "volume_expansion": -0.127,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0331,
+      "tradeable": false,
+      "reason": "long_setup: breakout, downtrend",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "SMH",
+      "score": -0.04,
+      "components": {
+        "momentum_5d": 0.603,
+        "momentum_10d": -0.235,
+        "momentum_20d": -0.285,
+        "relative_strength": -0.477,
+        "volume_expansion": -0.253,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0653,
+      "tradeable": false,
+      "reason": "short_setup: mom20=-14.2%, RS=-9.5%, breakout, downtrend",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "XLE",
+      "score": -0.058,
+      "components": {
+        "momentum_5d": 0.134,
+        "momentum_10d": -0.126,
+        "momentum_20d": -0.223,
+        "relative_strength": -0.322,
+        "volume_expansion": -0.12,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0216,
+      "tradeable": false,
+      "reason": "short_setup: mom20=-11.1%, RS=-6.4%, breakout, downtrend",
+      "bucket": "inflation_energy"
+    },
+    {
+      "ticker": "NVDA",
+      "score": -0.091,
+      "components": {
+        "momentum_5d": 1.0,
+        "momentum_10d": -0.193,
+        "momentum_20d": -0.512,
+        "relative_strength": -1.0,
+        "volume_expansion": -0.26,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0874,
+      "tradeable": false,
+      "reason": "short_setup: mom20=-25.6%, RS=-20.9%, breakout, downtrend",
+      "bucket": "ai_nasdaq_semis"
+    },
+    {
+      "ticker": "ORCL",
+      "score": -0.091,
+      "components": {
+        "momentum_5d": 0.457,
+        "momentum_10d": -0.358,
+        "momentum_20d": -0.311,
+        "relative_strength": -0.541,
+        "volume_expansion": -0.056,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0662,
+      "tradeable": false,
+      "reason": "short_setup: mom20=-15.5%, RS=-10.8%, breakout, downtrend",
+      "bucket": "software_quality"
+    },
+    {
+      "ticker": "XOM",
+      "score": -0.1,
+      "components": {
+        "momentum_5d": 0.046,
+        "momentum_10d": -0.161,
+        "momentum_20d": -0.276,
+        "relative_strength": -0.454,
+        "volume_expansion": 0.049,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0207,
+      "tradeable": false,
+      "reason": "short_setup: mom20=-13.8%, RS=-9.1%, breakout, downtrend",
+      "bucket": "inflation_energy"
+    },
+    {
+      "ticker": "OXY",
+      "score": -0.123,
+      "components": {
+        "momentum_5d": 0.113,
+        "momentum_10d": -0.185,
+        "momentum_20d": -0.277,
+        "relative_strength": -0.458,
+        "volume_expansion": -0.254,
+        "breakout_flag": 1.0,
+        "trend_filter": -1.0,
+        "volatility_penalty": -0.0
+      },
+      "atr_pct": 0.0274,
+      "tradeable": false,
+      "reason": "short_setup: mom20=-13.9%, RS=-9.2%, breakout, downtrend",
+      "bucket": "inflation_energy"
+    }
+  ],
+  "target_weights": {
+    "PANW": 0.18,
+    "TSLA": 0.18,
+    "GOOGL": 0.18,
+    "SPY": 0.1,
+    "QQQ": 0.1,
+    "GLD": 0.1
+  },
+  "allocation_reason": "regime=NEUTRAL | primary_picks=3(54%) | fallback=['SPY', 'QQQ', 'GLD'] | unfilled=16.00%",
+  "invested_ratio_after_target": 0.84,
+  "current_weights": {},
+  "rebalance_orders": [
+    {
+      "symbol": "PANW",
+      "action": "BUY",
+      "asset_class": "us_equity",
+      "current_value": 0.0,
+      "target_value": 16290.88,
+      "delta": 16290.88,
+      "current_qty": 0.0,
+      "qty_delta": null,
+      "current_price": null,
+      "reason": "new position at target 18.0%"
+    },
+    {
+      "symbol": "TSLA",
+      "action": "BUY",
+      "asset_class": "us_equity",
+      "current_value": 0.0,
+      "target_value": 16290.88,
+      "delta": 16290.88,
+      "current_qty": 0.0,
+      "qty_delta": null,
+      "current_price": null,
+      "reason": "new position at target 18.0%"
+    },
+    {
+      "symbol": "GOOGL",
+      "action": "BUY",
+      "asset_class": "us_equity",
+      "current_value": 0.0,
+      "target_value": 16290.88,
+      "delta": 16290.88,
+      "current_qty": 0.0,
+      "qty_delta": null,
+      "current_price": null,
+      "reason": "new position at target 18.0%"
+    },
+    {
+      "symbol": "SPY",
+      "action": "BUY",
+      "asset_class": "us_equity",
+      "current_value": 0.0,
+      "target_value": 9050.49,
+      "delta": 9050.49,
+      "current_qty": 0.0,
+      "qty_delta": null,
+      "current_price": null,
+      "reason": "new position at target 10.0%"
+    },
+    {
+      "symbol": "QQQ",
+      "action": "BUY",
+      "asset_class": "us_equity",
+      "current_value": 0.0,
+      "target_value": 9050.49,
+      "delta": 9050.49,
+      "current_qty": 0.0,
+      "qty_delta": null,
+      "current_price": null,
+      "reason": "new position at target 10.0%"
+    },
+    {
+      "symbol": "GLD",
+      "action": "BUY",
+      "asset_class": "us_equity",
+      "current_value": 0.0,
+      "target_value": 9050.49,
+      "delta": 9050.49,
+      "current_qty": 0.0,
+      "qty_delta": null,
+      "current_price": null,
+      "reason": "new position at target 10.0%"
+    }
+  ],
+  "risk_checks": {
+    "passed": [
+      "PANW:BUY",
+      "TSLA:BUY",
+      "GOOGL:BUY",
+      "SPY:BUY",
+      "QQQ:BUY",
+      "GLD:BUY"
+    ],
+    "failed": [],
+    "n_orders": 6,
+    "n_hold": 0
+  },
+  "learning_loop_ref": "2026-12-01",
+  "trace_log_lines": 37
+}
