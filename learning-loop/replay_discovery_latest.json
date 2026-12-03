@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-01T23:00:17.582944+00:00",
-  "generated_at_iso": "2026-12-01T23:00:17.650207+00:00",
-  "git_head": "d73206f59eb1863ebd08fe9cffc71093596a3cbc",
+  "as_of": "2026-12-03T04:09:32.306356+00:00",
+  "generated_at_iso": "2026-12-03T04:09:32.372103+00:00",
+  "git_head": "e6f381ea831a06efdcde507a5af5050383a2f3b4",
   "lookback_days": 7,
   "missing_snapshots": [
     "SPY",
