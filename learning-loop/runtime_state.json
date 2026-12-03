@@ -1,5 +1,5 @@
 {
-  "_last_writer": "llm-availability",
+  "_last_writer": "heartbeat",
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
@@ -21,9 +21,9 @@
     },
     "exit-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-03T20:41:34.273395+00:00",
+      "last_seen_iso": "2026-12-03T20:51:16.347544+00:00",
       "last_status": "ok",
-      "pings_today": 204
+      "pings_today": 205
     },
     "geo-monitor": {
       "last_message": "",
@@ -82,7 +82,7 @@
     "intraday_peak_pnl": 0.0,
     "intraday_peak_pnl_pct": 0.0,
     "last_action": "noop",
-    "last_update_at": "2026-12-03T20:41:34.220569+00:00",
+    "last_update_at": "2026-12-03T20:51:16.344542+00:00",
     "max_gross_target": 1.5,
     "options_first_reduction": false,
     "peak_at": "2026-12-03T00:01:21.784943+00:00",
