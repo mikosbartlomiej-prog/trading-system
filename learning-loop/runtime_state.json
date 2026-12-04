@@ -3,9 +3,9 @@
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
-      "last_seen_iso": "2026-12-03T23:55:45.155494+00:00",
+      "last_seen_iso": "2026-12-04T00:00:53.418613+00:00",
       "last_status": "ok",
-      "pings_today": 279
+      "pings_today": 1
     },
     "defense-monitor": {
       "last_message": "",
