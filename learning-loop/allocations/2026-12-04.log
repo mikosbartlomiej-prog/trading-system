@@ -1,0 +1,40 @@
+[10:29:26 INFO] ============================================================
+[10:29:26 INFO] AccountAwareAllocator — daily plan 2026-12-04
+[10:29:26 INFO] ============================================================
+[10:29:26 INFO] ── Step 1: fetching account state ──
+[10:29:26 INFO]   equity=$  90504.88  cash=$ 316767.08  buying_power=$ 362019.52
+[10:29:26 INFO] ── Step 2: fetching open positions ──
+[10:29:26 INFO]   0 positions, invested_ratio=0.0000 (target=1.00, min=0.98)
+[10:29:26 INFO]   PDT mode=OK  dt_remaining=3
+[10:29:26 INFO] ── Step 3: defensive mode check ──
+[10:29:26 INFO]   defensive_mode OFF → proceed with deployment
+[10:29:26 INFO] ── Step 4: regime detection ──
+[10:29:26 INFO]   regime=NEUTRAL  source=auto  size_mult=0.70
+[10:29:26 INFO]     allowed_buckets=['ai_nasdaq_semis', 'software_quality', 'inflation_energy', 'crypto']
+[10:29:26 INFO] ── Step 5: scoring allowed universe ──
+[10:29:27 DBG ]     PANW     score=+0.903  bucket=software_quality
+[10:29:27 DBG ]     CRWD     score=+0.676  bucket=software_quality
+[10:29:27 DBG ]     TSLA     score=+0.383  bucket=ai_nasdaq_semis
+[10:29:27 DBG ]     AVGO     score=+0.358  bucket=ai_nasdaq_semis
+[10:29:27 DBG ]     AMD      score=+0.327  bucket=ai_nasdaq_semis
+[10:29:27 INFO] ── Step 6: target weight construction ──
+[10:29:27 INFO]   reason: regime=NEUTRAL | primary_picks=4(72%) | fallback=['SPY', 'QQQ', 'GLD']
+[10:29:27 INFO]   target_invested_ratio_after_plan = 1.0000
+[10:29:27 DBG ]     PANW       target_weight=0.1800 ($16290.88)
+[10:29:27 DBG ]     CRWD       target_weight=0.1800 ($16290.88)
+[10:29:27 DBG ]     TSLA       target_weight=0.1800 ($16290.88)
+[10:29:27 DBG ]     AVGO       target_weight=0.1800 ($16290.88)
+[10:29:27 DBG ]     SPY        target_weight=0.1000 ($9050.49)
+[10:29:27 DBG ]     QQQ        target_weight=0.1000 ($9050.49)
+[10:29:27 DBG ]     GLD        target_weight=0.0800 ($7240.39)
+[10:29:27 INFO] ── Step 7: rebalance order generation ──
+[10:29:27 INFO]     PANW     BUY     current=$     0.00 target=$ 16290.88 delta=$+16290.88  -- new position at target 18.0%
+[10:29:27 INFO]     CRWD     BUY     current=$     0.00 target=$ 16290.88 delta=$+16290.88  -- new position at target 18.0%
+[10:29:27 INFO]     TSLA     BUY     current=$     0.00 target=$ 16290.88 delta=$+16290.88  -- new position at target 18.0%
+[10:29:27 INFO]     AVGO     BUY     current=$     0.00 target=$ 16290.88 delta=$+16290.88  -- new position at target 18.0%
+[10:29:27 INFO]     SPY      BUY     current=$     0.00 target=$  9050.49 delta=$ +9050.49  -- new position at target 10.0%
+[10:29:27 INFO]     QQQ      BUY     current=$     0.00 target=$  9050.49 delta=$ +9050.49  -- new position at target 10.0%
+[10:29:27 INFO]     GLD      BUY     current=$     0.00 target=$  7240.39 delta=$ +7240.39  -- new position at target 8.0%
+[10:29:27 INFO]   summary: 7 actionable + 0 hold; passed=7  failed=0
+[10:29:27 INFO] ── Step 8: plan complete ──
+[10:29:27 INFO]   auto_execute=True  (flip config/capital_deployment.json::capital_deployment.auto_execute_rebalance to enable)
