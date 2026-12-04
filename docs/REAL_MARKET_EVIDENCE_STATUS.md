@@ -1,15 +1,15 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-03T04:08:50.317882+00:00`
-**As of:** `2026-12-03T04:08:50.249824+00:00`
-**Git HEAD:** `e6f381ea831a06efdcde507a5af5050383a2f3b4`
+**Generated:** `2026-12-04T05:28:56.380423+00:00`
+**As of:** `2026-12-04T05:28:56.317725+00:00`
+**Git HEAD:** `b00fca5d01eccd8d15f362236f20178cc366587d`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `490` |
+| Total ledger rows today | `650` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
 | Observation records today (DO NOT count toward unlock) | `0` |
 
@@ -17,28 +17,28 @@
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 490 |
+| `crypto-monitor` | 650 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-momentum` | 490 |
+| `crypto-momentum` | 650 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `BTC/USD` | 49 |
-| `ETH/USD` | 49 |
-| `SOL/USD` | 49 |
-| `AVAX/USD` | 49 |
-| `LINK/USD` | 49 |
-| `DOT/USD` | 49 |
-| `LTC/USD` | 49 |
-| `BCH/USD` | 49 |
-| `UNI/USD` | 49 |
-| `AAVE/USD` | 49 |
+| `BTC/USD` | 65 |
+| `ETH/USD` | 65 |
+| `SOL/USD` | 65 |
+| `AVAX/USD` | 65 |
+| `LINK/USD` | 65 |
+| `DOT/USD` | 65 |
+| `LTC/USD` | 65 |
+| `BCH/USD` | 65 |
+| `UNI/USD` | 65 |
+| `AAVE/USD` | 65 |
 
 ## Confidence-score distribution
 
@@ -48,13 +48,13 @@
 | `0.5-0.65` | 0 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
-| `null` | 490 |
+| `null` | 650 |
 
 ## Gate-decision distribution
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 490 |
+| `UNKNOWN` | 650 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
@@ -76,7 +76,7 @@
 
 | Field | Value |
 |---|---|
-| Last workflow run id | `46876196775` |
+| Last workflow run id | `47145532834` |
 | Last workflow run conclusion | `success` |
 | Last collector status | `SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA` |
 | Secrets status | `SECRETS_AVAILABLE` |

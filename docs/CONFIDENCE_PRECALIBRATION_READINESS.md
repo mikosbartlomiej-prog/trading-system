@@ -1,10 +1,10 @@
 # Confidence Pre-Calibration Readiness (v3.27.0)
 
-**Generated:** `2026-12-03T04:09:31.866392+00:00`
-**As of:** `2026-12-03T04:09:31.495908+00:00`
-**Git HEAD:** `e6f381ea831a06efdcde507a5af5050383a2f3b4`
+**Generated:** `2026-12-04T05:29:36.516102+00:00`
+**As of:** `2026-12-04T05:29:36.232228+00:00`
+**Git HEAD:** `b00fca5d01eccd8d15f362236f20178cc366587d`
 **Window:** last 7 days
-**Rows total:** `17564`
+**Rows total:** `17684`
 **Positive rows (non-null confidence_score):** `94`
 
 ## v3.27 Source separation
@@ -17,7 +17,7 @@
 |---|---|---|
 | PRODUCTION_POSITIVE_ROWS | `94` | yes |
 | REPLAY_POSITIVE_ROWS     | `0` | NO (review-only) |
-| NEAR_MISS_ROWS           | `22837` | NO (advisory) |
+| NEAR_MISS_ROWS           | `22708` | NO (advisory) |
 | FIXTURE_ONLY_ROWS        | `0` | NO (test artefacts) |
 | OUTCOMES_AVAILABLE       | `False` | gate for calibration |
 
@@ -37,11 +37,11 @@
 | Stat | Value |
 |---|---|
 | `count` | 94 |
-| `min` | 0.1097 |
-| `median` | 0.4268 |
+| `min` | 0.1051 |
+| `median` | 0.3378 |
 | `p95` | 0.59 |
 | `max` | 0.5975 |
-| `mean` | 0.3645 |
+| `mean` | 0.3257 |
 
 ## Builder completeness
 
@@ -60,7 +60,7 @@ Default-only components: `9`
 
 | Component | Samples | Min | Max | Mean | Variance | Varying |
 |---|---|---|---|---|---|---|
-| `anomaly_penalty` | 94 | 0.2 | 1.0 | 0.6207 | 0.088463 | yes |
+| `anomaly_penalty` | 94 | 0.2 | 1.0 | 0.5633 | 0.094956 | yes |
 | `data_quality` | 94 | 0.5 | 0.5 | 0.5 | 0.0 | no |
 | `edge_evidence` | 94 | 0.5 | 0.5 | 0.5 | 0.0 | no |
 | `event_risk_penalty` | 94 | 1.0 | 1.0 | 1.0 | 0.0 | no |
@@ -69,9 +69,9 @@ Default-only components: `9`
 | `recent_strategy_health` | 94 | 0.5 | 0.5 | 0.5 | 0.0 | no |
 | `regime_alignment` | 94 | 0.7 | 0.7 | 0.7 | 0.0 | no |
 | `risk_state` | 94 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `signal_strength` | 94 | 0.6 | 0.8 | 0.7255 | 0.009449 | yes |
+| `signal_strength` | 94 | 0.468 | 0.8 | 0.674 | 0.017604 | yes |
 | `slippage_risk` | 94 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `system_health` | 94 | 0.3636 | 0.8182 | 0.528 | 0.011246 | yes |
+| `system_health` | 94 | 0.3636 | 0.7273 | 0.5184 | 0.009389 | yes |
 
 ## Confidence decision counts
 

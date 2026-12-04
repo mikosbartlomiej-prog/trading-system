@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T04:09:36.395421+00:00",
+  "as_of": "2026-12-04T05:29:40.979388+00:00",
   "crypto_universe": [
     "BTC/USD",
     "ETH/USD",
@@ -17,7 +17,7 @@
     "PANW",
     "ORCL"
   ],
-  "generated_at_iso": "2026-12-03T04:09:36.608088+00:00",
+  "generated_at_iso": "2026-12-04T05:29:41.190544+00:00",
   "recommendation_distribution": {
     "KEEP": 5,
     "REMOVE_LOW_QUALITY": 8
@@ -136,35 +136,35 @@
       "symbol": "ORCL"
     },
     {
-      "advisory_reason": "rows=1747, near_misses=2395, candidates=1747",
+      "advisory_reason": "rows=1759, near_misses=2344, candidates=1759",
       "asset_class": "crypto",
-      "candidates_7d": 1747,
+      "candidates_7d": 1759,
       "data_failure_token_distribution": {},
       "inferred_liquidity_proxy": null,
       "latest_volume": null,
-      "ledger_rows_7d": 1747,
+      "ledger_rows_7d": 1759,
       "modifies_live_universe": false,
-      "near_miss_count_7d": 2395,
+      "near_miss_count_7d": 2344,
       "recommendation": "KEEP",
       "spread_proxy_pct": null,
       "symbol": "BTC/USD"
     },
     {
-      "advisory_reason": "rows=1769, near_misses=2265, candidates=1769",
+      "advisory_reason": "rows=1781, near_misses=2320, candidates=1781",
       "asset_class": "crypto",
-      "candidates_7d": 1769,
+      "candidates_7d": 1781,
       "data_failure_token_distribution": {},
       "inferred_liquidity_proxy": null,
       "latest_volume": null,
-      "ledger_rows_7d": 1769,
+      "ledger_rows_7d": 1781,
       "modifies_live_universe": false,
-      "near_miss_count_7d": 2265,
+      "near_miss_count_7d": 2320,
       "recommendation": "KEEP",
       "spread_proxy_pct": null,
       "symbol": "ETH/USD"
     },
     {
-      "advisory_reason": "rows=1759, near_misses=1861, candidates=1759",
+      "advisory_reason": "rows=1759, near_misses=1835, candidates=1759",
       "asset_class": "crypto",
       "candidates_7d": 1759,
       "data_failure_token_distribution": {},
@@ -172,27 +172,13 @@
       "latest_volume": null,
       "ledger_rows_7d": 1759,
       "modifies_live_universe": false,
-      "near_miss_count_7d": 1861,
+      "near_miss_count_7d": 1835,
       "recommendation": "KEEP",
       "spread_proxy_pct": null,
       "symbol": "SOL/USD"
     },
     {
-      "advisory_reason": "rows=1747, near_misses=2162, candidates=1747",
-      "asset_class": "crypto",
-      "candidates_7d": 1747,
-      "data_failure_token_distribution": {},
-      "inferred_liquidity_proxy": null,
-      "latest_volume": null,
-      "ledger_rows_7d": 1747,
-      "modifies_live_universe": false,
-      "near_miss_count_7d": 2162,
-      "recommendation": "KEEP",
-      "spread_proxy_pct": null,
-      "symbol": "LTC/USD"
-    },
-    {
-      "advisory_reason": "rows=1759, near_misses=2571, candidates=1759",
+      "advisory_reason": "rows=1759, near_misses=2277, candidates=1759",
       "asset_class": "crypto",
       "candidates_7d": 1759,
       "data_failure_token_distribution": {},
@@ -200,7 +186,21 @@
       "latest_volume": null,
       "ledger_rows_7d": 1759,
       "modifies_live_universe": false,
-      "near_miss_count_7d": 2571,
+      "near_miss_count_7d": 2277,
+      "recommendation": "KEEP",
+      "spread_proxy_pct": null,
+      "symbol": "LTC/USD"
+    },
+    {
+      "advisory_reason": "rows=1771, near_misses=2475, candidates=1771",
+      "asset_class": "crypto",
+      "candidates_7d": 1771,
+      "data_failure_token_distribution": {},
+      "inferred_liquidity_proxy": null,
+      "latest_volume": null,
+      "ledger_rows_7d": 1771,
+      "modifies_live_universe": false,
+      "near_miss_count_7d": 2475,
       "recommendation": "KEEP",
       "spread_proxy_pct": null,
       "symbol": "AVAX/USD"
