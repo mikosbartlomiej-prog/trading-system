@@ -1,72 +1,72 @@
 {
   "components": [
     {
-      "age_seconds": 188.556534,
+      "age_seconds": 219.367647,
       "component": "crypto-monitor",
-      "last_seen_iso": "2026-12-04T05:25:47.497614+00:00",
+      "last_seen_iso": "2026-12-05T13:35:36.088443+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 199.161175,
+      "age_seconds": 500.175422,
       "component": "defense-monitor",
-      "last_seen_iso": "2026-12-04T05:25:36.892973+00:00",
+      "last_seen_iso": "2026-12-05T13:30:55.280668+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 171.002442,
+      "age_seconds": 187.589978,
       "component": "twitter-monitor",
-      "last_seen_iso": "2026-12-04T05:26:05.051706+00:00",
+      "last_seen_iso": "2026-12-05T13:36:07.866112+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 29307.624911,
+      "age_seconds": null,
       "component": "reddit-monitor",
-      "last_seen_iso": "2026-12-03T21:20:28.429237+00:00",
-      "status": "FRESH",
+      "last_seen_iso": null,
+      "status": "MISSING",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 785.40747,
+      "age_seconds": 514.726671,
       "component": "geo-monitor",
-      "last_seen_iso": "2026-12-04T05:15:50.646678+00:00",
+      "last_seen_iso": "2026-12-05T13:30:40.729419+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 6996.990642,
+      "age_seconds": 2257.025224,
       "component": "politician-monitor",
-      "last_seen_iso": "2026-12-04T03:32:19.063506+00:00",
+      "last_seen_iso": "2026-12-05T13:01:38.430866+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 34352.052044,
+      "age_seconds": null,
       "component": "options-monitor",
-      "last_seen_iso": "2026-12-03T19:56:24.002104+00:00",
-      "status": "FRESH",
+      "last_seen_iso": null,
+      "status": "MISSING",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 192.76712,
+      "age_seconds": 221.855909,
       "component": "options-exit-monitor",
-      "last_seen_iso": "2026-12-04T05:25:43.287028+00:00",
+      "last_seen_iso": "2026-12-05T13:35:33.600181+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 34335.596485,
+      "age_seconds": null,
       "component": "price-monitor",
-      "last_seen_iso": "2026-12-03T19:56:40.457663+00:00",
-      "status": "FRESH",
+      "last_seen_iso": null,
+      "status": "MISSING",
       "threshold_seconds": 86400
     },
     {
-      "age_seconds": 201.989675,
+      "age_seconds": 222.744137,
       "component": "exit-monitor",
-      "last_seen_iso": "2026-12-04T05:25:34.064473+00:00",
+      "last_seen_iso": "2026-12-05T13:35:32.711953+00:00",
       "status": "FRESH",
       "threshold_seconds": 86400
     },
@@ -79,12 +79,12 @@
     }
   ],
   "exit_code": 0,
-  "generated_at_iso": "2026-12-04T05:28:56.054148+00:00",
+  "generated_at_iso": "2026-12-05T13:39:15.456090+00:00",
   "market_open": false,
-  "market_reason": "closed",
+  "market_reason": "weekend",
   "summary": {
-    "fresh": 10,
-    "missing": 1,
+    "fresh": 7,
+    "missing": 4,
     "stale": 0,
     "total": 11
   },

@@ -1,8 +1,8 @@
 # Replay entry-candidate discovery (v3.26.0)
 
-**Generated:** `2026-12-04T05:29:37.023202+00:00`
-**As of:** `2026-12-04T05:29:36.956064+00:00`
-**Git HEAD:** `b00fca5d01eccd8d15f362236f20178cc366587d`
+**Generated:** `2026-12-05T13:39:49.794485+00:00`
+**As of:** `2026-12-05T13:39:49.742364+00:00`
+**Git HEAD:** `e1a0ff02da991fb152c9a468b3bcbb3dde266860`
 **Lookback days:** `7`
 **Snapshot dir:** `learning-loop/backfill_snapshots`
 
