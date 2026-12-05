@@ -21,9 +21,9 @@
     },
     "exit-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-05T02:55:40.867686+00:00",
+      "last_seen_iso": "2026-12-05T03:00:38.160644+00:00",
       "last_status": "ok",
-      "pings_today": 29
+      "pings_today": 30
     },
     "geo-monitor": {
       "last_message": "",
@@ -82,7 +82,7 @@
     "intraday_peak_pnl": 0.0,
     "intraday_peak_pnl_pct": 0.0,
     "last_action": "noop",
-    "last_update_at": "2026-12-05T02:55:40.864355+00:00",
+    "last_update_at": "2026-12-05T03:00:38.157290+00:00",
     "max_gross_target": 1.5,
     "options_first_reduction": false,
     "peak_at": "2026-12-05T00:05:50.288336+00:00",
