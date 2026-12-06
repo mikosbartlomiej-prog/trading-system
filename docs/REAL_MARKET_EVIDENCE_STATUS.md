@@ -1,15 +1,15 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-05T13:39:15.635512+00:00`
-**As of:** `2026-12-05T13:39:15.562568+00:00`
-**Git HEAD:** `e1a0ff02da991fb152c9a468b3bcbb3dde266860`
+**Generated:** `2026-12-06T13:50:45.772745+00:00`
+**As of:** `2026-12-06T13:50:45.707869+00:00`
+**Git HEAD:** `9e46a1d5c3cd5c870a0fbd15513f97194ed4632b`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `1723` |
+| Total ledger rows today | `1731` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
 | Observation records today (DO NOT count toward unlock) | `0` |
 
@@ -17,45 +17,46 @@
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 1723 |
+| `crypto-monitor` | 1731 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-momentum` | 1557 |
-| `crypto-oversold-bounce` | 166 |
+| `crypto-breakdown` | 192 |
+| `crypto-momentum` | 1377 |
+| `crypto-oversold-bounce` | 162 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `LINK/USD` | 199 |
-| `ETH/USD` | 176 |
-| `AVAX/USD` | 176 |
-| `DOT/USD` | 176 |
-| `UNI/USD` | 176 |
-| `BTC/USD` | 164 |
-| `SOL/USD` | 164 |
-| `LTC/USD` | 164 |
-| `BCH/USD` | 164 |
-| `AAVE/USD` | 164 |
+| `LINK/USD` | 190 |
+| `AVAX/USD` | 177 |
+| `AAVE/USD` | 177 |
+| `SOL/USD` | 176 |
+| `LTC/USD` | 176 |
+| `BTC/USD` | 175 |
+| `ETH/USD` | 165 |
+| `DOT/USD` | 165 |
+| `BCH/USD` | 165 |
+| `UNI/USD` | 165 |
 
 ## Confidence-score distribution
 
 | Bucket | Count |
 |---|---|
-| `0.0-0.5` | 47 |
-| `0.5-0.65` | 36 |
+| `0.0-0.5` | 60 |
+| `0.5-0.65` | 21 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
-| `null` | 1640 |
+| `null` | 1650 |
 
 ## Gate-decision distribution
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 1723 |
+| `UNKNOWN` | 1731 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
