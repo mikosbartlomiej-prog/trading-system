@@ -1,17 +1,17 @@
 {
   "counters_snapshot": {
     "completed_shadow_outcomes_count": 0,
-    "halt_path_records_count": 351,
+    "halt_path_records_count": 352,
     "real_market_opportunities_count": 0,
     "scaffold_no_market_data_records_count": 5
   },
   "diagnostic_token_counts": {},
-  "generated_at_iso": "2026-12-04T21:36:39.358648+00:00",
+  "generated_at_iso": "2026-12-08T03:08:24.900790+00:00",
   "last_collector_status": "SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA",
   "last_collector_summary": {},
   "last_resolver_status": "RESOLVED",
   "last_workflow_run_conclusion": "success",
-  "last_workflow_run_id": "47429945241",
+  "last_workflow_run_id": "47976242717",
   "rationale": [
     "real_market_opportunities_count=0; workflow + data path appear healthy"
   ],
