@@ -1,8 +1,8 @@
 # Opportunity Density Plan (v3.27.0)
 
-**Generated:** `2026-12-07T16:00:01.701882+00:00`
-**As of:** `2026-12-07T16:00:01.601295+00:00`
-**Git HEAD:** `80eba47cdb865802ce444f0e96ae02debed073a1`
+**Generated:** `2026-12-08T15:49:36.562079+00:00`
+**As of:** `2026-12-08T15:49:36.461446+00:00`
+**Git HEAD:** `5df2a1b000a1a961940c6509397fb247714742a2`
 
 > Reporter NEVER recommends auto-lowering thresholds. NEVER recommends
 > enabling broker / paper / live. NEVER promises profit. NEVER counts
@@ -13,7 +13,7 @@
 
 | Strategy | Replay candidates | Near-miss rate | Signals fired | Recommendation | Realism |
 |---|---|---|---|---|---|
-| `crypto-momentum` | 0 | 0.1217 | 48 | `KEEP` | `REALISTIC` |
+| `crypto-momentum` | 0 | 0.1167 | 48 | `KEEP` | `REALISTIC` |
 | `crypto-oversold-bounce` | 0 | 0.0 | 574 | `REPLAY_TEST_VARIANT` | `TOO_LOOSE` |
 | `momentum-long` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
 | `momentum-long-loose` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
@@ -23,16 +23,16 @@
 
 | Symbol | Near-miss count | Top strategy |
 |---|---|---|
-| `LTC/USD` | 2603 | `crypto-momentum` |
-| `LINK/USD` | 2483 | `crypto-momentum` |
-| `ETH/USD` | 2408 | `crypto-momentum` |
-| `BCH/USD` | 2400 | `crypto-momentum` |
-| `AVAX/USD` | 2301 | `crypto-momentum` |
-| `AAVE/USD` | 2236 | `crypto-momentum` |
-| `DOT/USD` | 2228 | `crypto-momentum` |
-| `BTC/USD` | 2045 | `crypto-momentum` |
-| `UNI/USD` | 1967 | `crypto-momentum` |
-| `SOL/USD` | 1881 | `crypto-momentum` |
+| `LINK/USD` | 2557 | `crypto-momentum` |
+| `LTC/USD` | 2505 | `crypto-momentum` |
+| `ETH/USD` | 2439 | `crypto-momentum` |
+| `AAVE/USD` | 2409 | `crypto-momentum` |
+| `DOT/USD` | 2293 | `crypto-momentum` |
+| `BCH/USD` | 2259 | `crypto-momentum` |
+| `AVAX/USD` | 2257 | `crypto-momentum` |
+| `UNI/USD` | 1983 | `crypto-momentum` |
+| `BTC/USD` | 1955 | `crypto-momentum` |
+| `SOL/USD` | 1920 | `crypto-momentum` |
 
 ## C. Variants worth observing (top 5 from quarantine)
 
@@ -88,7 +88,7 @@
 
 - Production positive rows: `311`
 - Replay positive rows: `0`
-- Near-miss rows (7d): `22984`
+- Near-miss rows (7d): `23009`
 - Outcomes available: `False`
 - Verdict (v3.27): `NOT_READY_NO_OUTCOMES`
 
@@ -97,7 +97,7 @@
 | Strategy | Sample | ETA band | Evaluations | Signals fired |
 |---|---|---|---|---|
 | `crypto-oversold-bounce` | 574 | `30d_full_review` | 574 | 574 |
-| `crypto-momentum` | 18296 | `30d_full_review` | 18296 | 48 |
+| `crypto-momentum` | 18163 | `30d_full_review` | 18163 | 48 |
 | `momentum-long` | 0 | `7d_minimum` | 0 | 0 |
 | `momentum-long-loose` | 0 | `7d_minimum` | 0 | 0 |
 | `overbought-short` | 0 | `7d_minimum` | 0 | 0 |

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T16:00:00.808780+00:00",
+  "as_of": "2026-12-08T15:49:35.625939+00:00",
   "completeness_summary": {
     "count": 0,
     "mean": null,
@@ -11,10 +11,10 @@
     "per_component": {
       "anomaly_penalty": {
         "max": 1.0,
-        "mean": 0.5942,
+        "mean": 0.6154,
         "min": 0.2,
         "samples": 311,
-        "variance": 0.111515,
+        "variance": 0.121277,
         "varying": true
       },
       "data_quality": {
@@ -99,10 +99,10 @@
       },
       "system_health": {
         "max": 0.8182,
-        "mean": 0.4794,
+        "mean": 0.4779,
         "min": 0.1818,
         "samples": 311,
-        "variance": 0.006765,
+        "variance": 0.00601,
         "varying": true
       }
     },
@@ -110,15 +110,15 @@
     "varying_components": 3
   },
   "decision_counts": {},
-  "generated_at_iso": "2026-12-07T16:00:01.069099+00:00",
-  "git_head": "80eba47cdb865802ce444f0e96ae02debed073a1",
+  "generated_at_iso": "2026-12-08T15:49:35.915772+00:00",
+  "git_head": "5df2a1b000a1a961940c6509397fb247714742a2",
   "params": {
     "min_positive_rows": 30,
     "min_varying_components": 4,
     "variance_epsilon": 1e-09
   },
   "positive_rows": 311,
-  "rows_total": 19181,
+  "rows_total": 19141,
   "safety": {
     "allow_broker_paper": false,
     "auto_adjusts_thresholds": false,
@@ -135,14 +135,14 @@
   "score_summary": {
     "count": 311,
     "max": 0.6203,
-    "mean": 0.3376,
+    "mean": 0.3502,
     "median": 0.3381,
     "min": 0.1051,
-    "p95": 0.5938
+    "p95": 0.5975
   },
   "source_separation": {
     "fixture_only_rows": 0,
-    "near_miss_rows": 22984,
+    "near_miss_rows": 23009,
     "note": "Calibration is NEVER recommended without outcomes. Replay / near-miss / fixture rows NEVER count as production positives.",
     "outcomes_available": false,
     "production_positive_rows": 311,

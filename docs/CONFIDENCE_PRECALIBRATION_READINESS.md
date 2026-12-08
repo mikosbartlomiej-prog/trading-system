@@ -1,10 +1,10 @@
 # Confidence Pre-Calibration Readiness (v3.27.0)
 
-**Generated:** `2026-12-07T16:00:01.069099+00:00`
-**As of:** `2026-12-07T16:00:00.808780+00:00`
-**Git HEAD:** `80eba47cdb865802ce444f0e96ae02debed073a1`
+**Generated:** `2026-12-08T15:49:35.915772+00:00`
+**As of:** `2026-12-08T15:49:35.625939+00:00`
+**Git HEAD:** `5df2a1b000a1a961940c6509397fb247714742a2`
 **Window:** last 7 days
-**Rows total:** `19181`
+**Rows total:** `19141`
 **Positive rows (non-null confidence_score):** `311`
 
 ## v3.27 Source separation
@@ -17,7 +17,7 @@
 |---|---|---|
 | PRODUCTION_POSITIVE_ROWS | `311` | yes |
 | REPLAY_POSITIVE_ROWS     | `0` | NO (review-only) |
-| NEAR_MISS_ROWS           | `22984` | NO (advisory) |
+| NEAR_MISS_ROWS           | `23009` | NO (advisory) |
 | FIXTURE_ONLY_ROWS        | `0` | NO (test artefacts) |
 | OUTCOMES_AVAILABLE       | `False` | gate for calibration |
 
@@ -39,9 +39,9 @@
 | `count` | 311 |
 | `min` | 0.1051 |
 | `median` | 0.3381 |
-| `p95` | 0.5938 |
+| `p95` | 0.5975 |
 | `max` | 0.6203 |
-| `mean` | 0.3376 |
+| `mean` | 0.3502 |
 
 ## Builder completeness
 
@@ -60,7 +60,7 @@ Default-only components: `9`
 
 | Component | Samples | Min | Max | Mean | Variance | Varying |
 |---|---|---|---|---|---|---|
-| `anomaly_penalty` | 311 | 0.2 | 1.0 | 0.5942 | 0.111515 | yes |
+| `anomaly_penalty` | 311 | 0.2 | 1.0 | 0.6154 | 0.121277 | yes |
 | `data_quality` | 311 | 0.5 | 0.5 | 0.5 | 0.0 | no |
 | `edge_evidence` | 311 | 0.5 | 0.5 | 0.5 | 0.0 | no |
 | `event_risk_penalty` | 311 | 1.0 | 1.0 | 1.0 | 0.0 | no |
@@ -71,7 +71,7 @@ Default-only components: `9`
 | `risk_state` | 311 | 0.5 | 0.5 | 0.5 | 0.0 | no |
 | `signal_strength` | 311 | 0.468 | 0.8 | 0.6777 | 0.011986 | yes |
 | `slippage_risk` | 311 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `system_health` | 311 | 0.1818 | 0.8182 | 0.4794 | 0.006765 | yes |
+| `system_health` | 311 | 0.1818 | 0.8182 | 0.4779 | 0.00601 | yes |
 
 ## Confidence decision counts
 

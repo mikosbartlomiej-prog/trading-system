@@ -1,53 +1,52 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-07T15:59:26.482549+00:00`
-**As of:** `2026-12-07T15:59:26.401496+00:00`
-**Git HEAD:** `80eba47cdb865802ce444f0e96ae02debed073a1`
+**Generated:** `2026-12-08T15:48:58.454763+00:00`
+**As of:** `2026-12-08T15:48:58.371331+00:00`
+**Git HEAD:** `5df2a1b000a1a961940c6509397fb247714742a2`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `1919` |
+| Total ledger rows today | `1918` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
-| Observation records today (DO NOT count toward unlock) | `0` |
+| Observation records today (DO NOT count toward unlock) | `20` |
 
 ## By monitor
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 1919 |
+| `crypto-monitor` | 1918 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-breakdown` | 49 |
-| `crypto-momentum` | 1772 |
-| `crypto-oversold-bounce` | 98 |
+| `crypto-momentum` | 1822 |
+| `crypto-oversold-bounce` | 96 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `UNI/USD` | 211 |
-| `ETH/USD` | 200 |
-| `AAVE/USD` | 199 |
+| `ETH/USD` | 223 |
+| `AVAX/USD` | 199 |
 | `BTC/USD` | 187 |
 | `SOL/USD` | 187 |
-| `AVAX/USD` | 187 |
 | `LINK/USD` | 187 |
 | `DOT/USD` | 187 |
 | `LTC/USD` | 187 |
 | `BCH/USD` | 187 |
+| `UNI/USD` | 187 |
+| `AAVE/USD` | 187 |
 
 ## Confidence-score distribution
 
 | Bucket | Count |
 |---|---|
-| `0.0-0.5` | 39 |
-| `0.5-0.65` | 10 |
+| `0.0-0.5` | 12 |
+| `0.5-0.65` | 36 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
 | `null` | 1870 |
@@ -56,7 +55,7 @@
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 1919 |
+| `UNKNOWN` | 1918 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
@@ -78,7 +77,7 @@
 
 | Field | Value |
 |---|---|
-| Last workflow run id | `47429945241` |
+| Last workflow run id | `47976242717` |
 | Last workflow run conclusion | `success` |
 | Last collector status | `SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA` |
 | Secrets status | `SECRETS_AVAILABLE` |
