@@ -51,9 +51,9 @@
     },
     "price-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-09T18:21:36.213024+00:00",
+      "last_seen_iso": "2026-12-09T18:36:31.604549+00:00",
       "last_status": "ok",
-      "pings_today": 45
+      "pings_today": 46
     },
     "reddit-monitor": {
       "last_message": "sent=0",
