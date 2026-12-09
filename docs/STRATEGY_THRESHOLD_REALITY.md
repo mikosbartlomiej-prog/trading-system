@@ -1,8 +1,8 @@
 # Strategy threshold reality
 
 **Reporter version:** v3.26.0
-**Generated at (UTC):** `2026-12-08T15:49:36.243320+00:00`
-**Window:** last 7 days (`18737` ledger rows scanned)
+**Generated at (UTC):** `2026-12-09T18:17:13.398854+00:00`
+**Window:** last 7 days (`19011` ledger rows scanned)
 
 > Recommendations are **advisory only**. This module NEVER auto-adjusts a threshold, NEVER promotes a variant to active, NEVER makes a broker or network call.
 
@@ -11,7 +11,7 @@
 | Strategy | Evals | Fired | Near-misses | Realism | Recommendation |
 |----------|------:|------:|------------:|---------|----------------|
 | `crypto-oversold-bounce` | 574 | 574 | 0 | TOO_LOOSE | REPLAY_TEST_VARIANT |
-| `crypto-momentum` | 18163 | 48 | 2409 | REALISTIC | KEEP |
+| `crypto-momentum` | 18437 | 48 | 2012 | REALISTIC | KEEP |
 | `momentum-long` | 0 | 0 | 0 | INSUFFICIENT_DATA | OBSERVE_MORE |
 | `momentum-long-loose` | 0 | 0 | 0 | INSUFFICIENT_DATA | OBSERVE_MORE |
 | `overbought-short` | 0 | 0 | 0 | INSUFFICIENT_DATA | OBSERVE_MORE |
@@ -21,8 +21,8 @@
 | Strategy | Metric | Threshold | Direction | Samples | Near-misses | Hits | Avg dist | Realism |
 |----------|--------|-----------|-----------|--------:|------------:|-----:|---------:|---------|
 | `crypto-oversold-bounce` | `rsi` | 30.0 | below | 574 | 0 | 574 | -4.6484 | TOO_LOOSE |
-| `crypto-momentum` | `rsi` | 60.0 | above | 18163 | 2120 | 2902 | -16.3720 | REALISTIC |
-| `crypto-momentum` | `move_24h_pct` | [3.0, 15.0] | between | 18163 | 289 | 1684 | -5.9625 | REALISTIC |
+| `crypto-momentum` | `rsi` | 60.0 | above | 18437 | 1689 | 4267 | -14.2468 | REALISTIC |
+| `crypto-momentum` | `move_24h_pct` | [3.0, 15.0] | between | 18437 | 323 | 2821 | -6.0415 | REALISTIC |
 
 ## Standing safety markers
 

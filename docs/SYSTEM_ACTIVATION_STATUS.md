@@ -1,6 +1,6 @@
 # SYSTEM ACTIVATION STATUS
 
-_Generated at:_ `2026-12-08T16:41:28.950183+00:00`
+_Generated at:_ `2026-12-09T18:17:16.876807+00:00`
 
 ## Top-level flags
 
@@ -22,14 +22,14 @@ _Generated at:_ `2026-12-08T16:41:28.950183+00:00`
 | `OPERATOR_WORK_REMAINING` | `False` |
 | `SECRET_WORK_REMAINING` | `True` |
 | `MARKET_DATA_WORK_REMAINING` | `True` |
-| `OPERATOR_ACTION_REASON` | position_recon_stale_s=15115397.178387 |
+| `OPERATOR_ACTION_REASON` | position_recon_stale_s=15207544.844177 |
 
 ## Next operator actions
 
 1. Re-run the position reconciliation reporter and verify Alpaca side reflects the same positions.
 
 **Master gate decision:** `ALLOCATOR_BLOCKED_POSITION_RECONCILIATION`  
-**Active blockers:** `position_recon_stale_s=15115397.178387`  
+**Active blockers:** `position_recon_stale_s=15207544.844177`  
 **LLM advisory status:** `unavailable`
 
 ## Subsystems
@@ -40,8 +40,8 @@ _Generated at:_ `2026-12-08T16:41:28.950183+00:00`
 | Safe mode | `AUTO` | `INACTIVE` | yes | — | auto on incident triggers; never auto-cleared |
 | Safe mode consistency checker | `ENFORCED` | `CONSISTENT` | yes | — | blocks allocator on audit-vs-runtime mismatch |
 | Equity reconciliation | `FRESH` | `EQUITY_GAP_OK` | yes | — | blocks allocator if unresolved, schema-invalid, or stale |
-| Allocator gate | `ENFORCED` | `ALLOCATOR_BLOCKED_POSITION_RECONCILIATION` | yes | position_recon_stale_s=15115397.178387 | fail-closed default UNKNOWN_BLOCK_FAIL_CLOSED |
-| Position reconciliation | `FRESH` | `STALE_AGE_S=15115397` | yes | position_recon_stale | informational outside market hours |
+| Allocator gate | `ENFORCED` | `ALLOCATOR_BLOCKED_POSITION_RECONCILIATION` | yes | position_recon_stale_s=15207544.844177 | fail-closed default UNKNOWN_BLOCK_FAIL_CLOSED |
+| Position reconciliation | `FRESH` | `STALE_AGE_S=15207544` | yes | position_recon_stale | informational outside market hours |
 | Kill switch | `DISARMED` | `DISARMED` | yes | — | informational |
 | Discovery reporters | `READ_ONLY_ON` | `MISSING` | no | — | never places orders |
 | Trigger watchlist | `READ_ONLY_ON` | `READ_ONLY_ON` | yes | — | never places orders |

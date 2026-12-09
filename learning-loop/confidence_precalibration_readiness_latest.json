@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08T15:49:35.625939+00:00",
+  "as_of": "2026-12-09T18:17:12.813952+00:00",
   "completeness_summary": {
     "count": 0,
     "mean": null,
@@ -110,15 +110,15 @@
     "varying_components": 3
   },
   "decision_counts": {},
-  "generated_at_iso": "2026-12-08T15:49:35.915772+00:00",
-  "git_head": "5df2a1b000a1a961940c6509397fb247714742a2",
+  "generated_at_iso": "2026-12-09T18:17:13.086851+00:00",
+  "git_head": "009240b67448185c9ca6e99b66d9386a2077ecd1",
   "params": {
     "min_positive_rows": 30,
     "min_varying_components": 4,
     "variance_epsilon": 1e-09
   },
   "positive_rows": 311,
-  "rows_total": 19141,
+  "rows_total": 19391,
   "safety": {
     "allow_broker_paper": false,
     "auto_adjusts_thresholds": false,
@@ -142,7 +142,7 @@
   },
   "source_separation": {
     "fixture_only_rows": 0,
-    "near_miss_rows": 23009,
+    "near_miss_rows": 26236,
     "note": "Calibration is NEVER recommended without outcomes. Replay / near-miss / fixture rows NEVER count as production positives.",
     "outcomes_available": false,
     "production_positive_rows": 311,
