@@ -45,9 +45,9 @@
     },
     "politician-monitor": {
       "last_message": "emitted=0",
-      "last_seen_iso": "2026-12-09T20:47:28.736925+00:00",
+      "last_seen_iso": "2026-12-10T00:02:00.425127+00:00",
       "last_status": "ok",
-      "pings_today": 8
+      "pings_today": 1
     },
     "price-monitor": {
       "last_message": "",
