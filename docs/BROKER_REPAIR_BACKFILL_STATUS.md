@@ -1,6 +1,6 @@
 # Broker repair backfill status
 
-_Generated at 2026-12-09T18:17:14.004164+00:00 by `scripts/backfill_broker_repair_from_incidents.py`._
+_Generated at 2026-12-10T20:01:51.968530+00:00 by `scripts/backfill_broker_repair_from_incidents.py`._
 
 ## Summary
 
