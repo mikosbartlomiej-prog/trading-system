@@ -1,71 +1,71 @@
 # Gate Distribution Status (v3.24.0)
 
-**Generated:** `2026-12-10T20:01:22.367965+00:00`
-**As of:** `2026-12-10T20:01:22.187416+00:00`
-**Git HEAD:** `efbb5c471b08aa4b08d994531e3f522e4eb927ca`
+**Generated:** `2026-12-11T21:15:11.593152+00:00`
+**As of:** `2026-12-11T21:15:11.341323+00:00`
+**Git HEAD:** `c418c5f5d6b3ddd3da20453cfd58da2380ce4390`
 **Window:** last 7 days
-**Total ledger rows:** `19538`
+**Total ledger rows:** `19596`
 **Shadow-eligible rows:** `0`
 
 ## Why `shadow_eligible_count = 0`
 
 | Factor | Share % | Explanation |
 |---|---|---|
-| `confidence_decision=BLOCK` | 0.9% | 169/19538 rows blocked at the confidence gate (BLOCK) |
+| `confidence_decision=BLOCK` | 0.9% | 169/19596 rows blocked at the confidence gate (BLOCK) |
 
 ## Top 3 blockers overall
 
 | Blocker | Count |
 |---|---|
-| `NO_BLOCKER` | 19538 |
+| `NO_BLOCKER` | 19596 |
 
 ## Top blocker per monitor
 
 | Monitor | Top blocker | Count | Share |
 |---|---|---|---|
-| `crypto-monitor` | `NO_BLOCKER` | 19538 | 100.0% |
+| `crypto-monitor` | `NO_BLOCKER` | 19596 | 100.0% |
 
 ## Top blocker per strategy
 
 | Strategy | Top blocker | Count | Share |
 |---|---|---|---|
-| `crypto-momentum` | `NO_BLOCKER` | 18572 | 100.0% |
-| `crypto-oversold-bounce` | `NO_BLOCKER` | 596 | 100.0% |
+| `crypto-momentum` | `NO_BLOCKER` | 18654 | 100.0% |
+| `crypto-oversold-bounce` | `NO_BLOCKER` | 572 | 100.0% |
 | `crypto-breakdown` | `NO_BLOCKER` | 370 | 100.0% |
 
 ## Rows by monitor
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 19538 |
+| `crypto-monitor` | 19596 |
 
 ## Rows by strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-momentum` | 18572 |
-| `crypto-oversold-bounce` | 596 |
+| `crypto-momentum` | 18654 |
+| `crypto-oversold-bounce` | 572 |
 | `crypto-breakdown` | 370 |
 
 ## Rows by risk_decision
 
 | Risk decision | Count |
 |---|---|
-| `UNKNOWN` | 19538 |
+| `UNKNOWN` | 19596 |
 
 ## Rows by confidence_decision
 
 | Confidence decision | Count |
 |---|---|
-| `OBSERVE_ONLY_SKIP` | 19240 |
+| `OBSERVE_ONLY_SKIP` | 19310 |
 | `BLOCK` | 169 |
-| `ALERT_ONLY` | 129 |
+| `ALERT_ONLY` | 117 |
 
 ## Rows by gate blocker
 
 | Gate blocker | Count |
 |---|---|
-| `NO_BLOCKER` | 19538 |
+| `NO_BLOCKER` | 19596 |
 
 ## Rows by data-failure token
 
@@ -77,13 +77,13 @@
 
 | Bucket | Count |
 |---|---|
-| `risk_blocked` | 19538 |
+| `risk_blocked` | 19596 |
 
 ## Actionable next-fix advice
 
 | Priority | Hint |
 |---|---|
-| `P2` | 19240 OBSERVE_ONLY_SKIP rows present. Verify v3.24 confidence emitter promotes top-level fields (or extend readers to consume raw_signal.* sentinels). |
+| `P2` | 19310 OBSERVE_ONLY_SKIP rows present. Verify v3.24 confidence emitter promotes top-level fields (or extend readers to consume raw_signal.* sentinels). |
 
 ## Standing markers
 

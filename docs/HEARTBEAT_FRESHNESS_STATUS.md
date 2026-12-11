@@ -1,24 +1,24 @@
 # Heartbeat Freshness Status
 
-- Generated at: `2026-12-10T20:01:21.784599+00:00`
-- US market session: **OPEN** (open)
-- Stale threshold in effect: `7200s`
-- Exit code: `3`
+- Generated at: `2026-12-11T21:15:10.619913+00:00`
+- US market session: **CLOSED** (after_hours)
+- Stale threshold in effect: `86400s`
+- Exit code: `0`
 
-- Summary: FRESH=8, STALE=2, MISSING=1, TOTAL=11
+- Summary: FRESH=10, STALE=0, MISSING=1, TOTAL=11
 
 | Component | Status | Age (s) | Last seen |
 |---|---|---|---|
-| `crypto-monitor` | FRESH | 322 | 2026-12-10T19:55:59.590070+00:00 |
-| `defense-monitor` | FRESH | 313 | 2026-12-10T19:56:09.217433+00:00 |
-| `twitter-monitor` | FRESH | 309 | 2026-12-10T19:56:12.471747+00:00 |
-| `reddit-monitor` | STALE | 35526 | 2026-12-10T10:09:15.341264+00:00 |
-| `geo-monitor` | FRESH | 921 | 2026-12-10T19:46:00.861951+00:00 |
-| `politician-monitor` | STALE | 10703 | 2026-12-10T17:02:58.353502+00:00 |
-| `options-monitor` | FRESH | 326 | 2026-12-10T19:55:55.595985+00:00 |
-| `options-exit-monitor` | FRESH | 317 | 2026-12-10T19:56:04.949236+00:00 |
-| `price-monitor` | FRESH | 305 | 2026-12-10T19:56:16.668199+00:00 |
-| `exit-monitor` | FRESH | 326 | 2026-12-10T19:55:55.947758+00:00 |
+| `crypto-monitor` | FRESH | 239 | 2026-12-11T21:11:11.334767+00:00 |
+| `defense-monitor` | FRESH | 552 | 2026-12-11T21:05:58.295834+00:00 |
+| `twitter-monitor` | FRESH | 539 | 2026-12-11T21:06:12.041436+00:00 |
+| `reddit-monitor` | FRESH | 35508 | 2026-12-11T11:23:23.065622+00:00 |
+| `geo-monitor` | FRESH | 3554 | 2026-12-11T20:15:56.773929+00:00 |
+| `politician-monitor` | FRESH | 746 | 2026-12-11T21:02:44.443607+00:00 |
+| `options-monitor` | FRESH | 4753 | 2026-12-11T19:55:58.035880+00:00 |
+| `options-exit-monitor` | FRESH | 249 | 2026-12-11T21:11:01.746221+00:00 |
+| `price-monitor` | FRESH | 4747 | 2026-12-11T19:56:03.552200+00:00 |
+| `exit-monitor` | FRESH | 257 | 2026-12-11T21:10:53.529270+00:00 |
 | `incident-pattern-detector` | MISSING | n/a | — |
 
 ## Standing markers
