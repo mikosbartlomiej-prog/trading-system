@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-12T19:59:09.294728+00:00",
-  "generated_at_iso": "2026-12-12T19:59:09.347875+00:00",
-  "git_head": "73d125f78b476f2ab0dd63ca0ab7aeeaa42c1267",
+  "as_of": "2026-12-13T19:24:52.806454+00:00",
+  "generated_at_iso": "2026-12-13T19:24:52.871025+00:00",
+  "git_head": "329276ed0573c953a0e452df4be74e013e57f213",
   "lookback_days": 7,
   "missing_snapshots": [
     "SPY",
@@ -129,7 +129,7 @@
       "candidate_records": [],
       "candidates": 0,
       "diagnostic": "OK",
-      "near_misses": 3,
+      "near_misses": 0,
       "strategy": "crypto-oversold-bounce",
       "symbol": "AVAX/USD",
       "threshold_crosses": 0
@@ -165,7 +165,7 @@
   ],
   "totals": {
     "candidates": 0,
-    "near_misses": 3,
+    "near_misses": 0,
     "rows": 10,
     "threshold_crosses": 0
   },
