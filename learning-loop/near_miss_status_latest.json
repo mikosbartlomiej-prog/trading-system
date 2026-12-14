@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-13T19:24:10.168170+00:00",
+  "as_of": "2026-12-14T21:25:13.033542+00:00",
   "flagged": [],
-  "generated_at_iso": "2026-12-13T19:24:10.292802+00:00",
-  "git_head": "329276ed0573c953a0e452df4be74e013e57f213",
+  "generated_at_iso": "2026-12-14T21:25:13.111402+00:00",
+  "git_head": "16d5d7d5295b6b11de90089faa073ac92a5c42db",
   "pairs": [
     {
       "abs_distance_ratio": 0.1433,
@@ -11,7 +11,7 @@
       "median_threshold": 60.0,
       "metric_name": "rsi",
       "p95_abs_distance": 8.6,
-      "sample_size": 19110,
+      "sample_size": 18622,
       "strategy_id": "crypto-momentum"
     },
     {
@@ -21,7 +21,7 @@
       "median_threshold": 30.0,
       "metric_name": "rsi",
       "p95_abs_distance": 4.210526,
-      "sample_size": 1683,
+      "sample_size": 1696,
       "strategy_id": "crypto-oversold-bounce"
     },
     {
@@ -39,7 +39,7 @@
     "flag_distance_ratio": 0.4,
     "min_sample": 10
   },
-  "rows_total": 21225,
+  "rows_total": 20750,
   "safety": {
     "allow_broker_paper": false,
     "auto_adjusts_thresholds": false,
