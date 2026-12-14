@@ -3,9 +3,9 @@
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
-      "last_seen_iso": "2026-12-14T00:06:00.935665+00:00",
+      "last_seen_iso": "2026-12-14T00:10:58.375491+00:00",
       "last_status": "ok",
-      "pings_today": 1
+      "pings_today": 2
     },
     "defense-monitor": {
       "last_message": "",
@@ -1099,13 +1099,13 @@
   },
   "routine_budget": {
     "by_routine": {
-      "crypto-curator": 1
+      "crypto-curator": 2
     },
     "by_tier": {
-      "P2_optional": 1
+      "P2_optional": 2
     },
     "date": "2026-12-14",
-    "last_updated": "2026-12-14T00:06:00.581916+00:00",
-    "total": 1
+    "last_updated": "2026-12-14T00:10:57.849809+00:00",
+    "total": 2
   }
 }
