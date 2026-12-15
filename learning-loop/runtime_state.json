@@ -9,9 +9,9 @@
     },
     "defense-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-15T19:36:06.639120+00:00",
+      "last_seen_iso": "2026-12-15T19:41:01.625936+00:00",
       "last_status": "ok",
-      "pings_today": 186
+      "pings_today": 187
     },
     "doj-monitor": {
       "last_message": "emitted=0",
