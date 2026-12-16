@@ -1,44 +1,44 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-16T00:38:32.500571+00:00`
-**As of:** `2026-12-16T00:38:32.471054+00:00`
-**Git HEAD:** `05250b146c6f0df9daf25524f30ed030ebbfcc7c`
+**Generated:** `2026-12-16T15:34:35.403405+00:00`
+**As of:** `2026-12-16T15:34:35.330775+00:00`
+**Git HEAD:** `8346c680bf5347dd0f0a5ff52f2b489f066507e3`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `70` |
+| Total ledger rows today | `1850` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
-| Observation records today (DO NOT count toward unlock) | `0` |
+| Observation records today (DO NOT count toward unlock) | `20` |
 
 ## By monitor
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 70 |
+| `crypto-monitor` | 1850 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-momentum` | 70 |
+| `crypto-momentum` | 1850 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `BTC/USD` | 7 |
-| `ETH/USD` | 7 |
-| `SOL/USD` | 7 |
-| `AVAX/USD` | 7 |
-| `LINK/USD` | 7 |
-| `DOT/USD` | 7 |
-| `LTC/USD` | 7 |
-| `BCH/USD` | 7 |
-| `UNI/USD` | 7 |
-| `AAVE/USD` | 7 |
+| `BTC/USD` | 185 |
+| `ETH/USD` | 185 |
+| `SOL/USD` | 185 |
+| `AVAX/USD` | 185 |
+| `LINK/USD` | 185 |
+| `DOT/USD` | 185 |
+| `LTC/USD` | 185 |
+| `BCH/USD` | 185 |
+| `UNI/USD` | 185 |
+| `AAVE/USD` | 185 |
 
 ## Confidence-score distribution
 
@@ -48,13 +48,13 @@
 | `0.5-0.65` | 0 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
-| `null` | 70 |
+| `null` | 1850 |
 
 ## Gate-decision distribution
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 70 |
+| `UNKNOWN` | 1850 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
@@ -76,7 +76,7 @@
 
 | Field | Value |
 |---|---|
-| Last workflow run id | `49523986588` |
+| Last workflow run id | `49737486981` |
 | Last workflow run conclusion | `success` |
 | Last collector status | `SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA` |
 | Secrets status | `SECRETS_AVAILABLE` |

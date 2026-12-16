@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-16T00:38:58.383950+00:00",
-  "generated_at_iso": "2026-12-16T00:38:58.449346+00:00",
-  "git_head": "05250b146c6f0df9daf25524f30ed030ebbfcc7c",
+  "as_of": "2026-12-16T15:35:09.923988+00:00",
+  "generated_at_iso": "2026-12-16T15:35:10.027103+00:00",
+  "git_head": "8346c680bf5347dd0f0a5ff52f2b489f066507e3",
   "inputs_available": {
     "confidence_precalibration_readiness": true,
     "monitor_emission_status": true,
     "near_miss_dir_present": true,
-    "near_miss_rows_7d": 21760,
+    "near_miss_rows_7d": 26705,
     "replay_discovery": true,
     "shadow_candidate_queue": true,
     "strategy_threshold_reality": true,
@@ -35,7 +35,7 @@
       {
         "actual_signals_fired": 24,
         "advisory_note": "operator-review only; auto-threshold changes refused",
-        "near_miss_rate": 0.1421,
+        "near_miss_rate": 0.1504,
         "recommendation": "KEEP",
         "replay_candidates": 0,
         "strategy_id": "crypto-momentum",
@@ -81,61 +81,61 @@
     "B_top_symbols_by_near_misses": [
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2547,
+        "near_miss_count": 3154,
         "symbol": "UNI/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2321,
-        "symbol": "DOT/USD",
-        "top_strategy": "crypto-momentum"
-      },
-      {
-        "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2288,
+        "near_miss_count": 2786,
         "symbol": "SOL/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2204,
-        "symbol": "AVAX/USD",
+        "near_miss_count": 2761,
+        "symbol": "DOT/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2169,
+        "near_miss_count": 2700,
         "symbol": "BCH/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2164,
-        "symbol": "LINK/USD",
+        "near_miss_count": 2663,
+        "symbol": "AVAX/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2132,
+        "near_miss_count": 2643,
         "symbol": "BTC/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 1975,
+        "near_miss_count": 2617,
+        "symbol": "LINK/USD",
+        "top_strategy": "crypto-momentum"
+      },
+      {
+        "advisory_note": "observational; never auto-promotes",
+        "near_miss_count": 2391,
         "symbol": "LTC/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 1769,
+        "near_miss_count": 2287,
         "symbol": "AAVE/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 1759,
+        "near_miss_count": 2199,
         "symbol": "ETH/USD",
         "top_strategy": "crypto-momentum"
       }
@@ -231,7 +231,7 @@
     ],
     "G_data_collection_plan": {
       "global": {
-        "near_miss_rows": 21760,
+        "near_miss_rows": 26705,
         "outcomes_available": false,
         "production_positive_rows": 106,
         "replay_positive_rows": 0,
@@ -250,9 +250,9 @@
         {
           "actual_signals_fired": 24,
           "advisory_note": "estimate based on current evaluation rate; NEVER auto-acts",
-          "current_sample": 16453,
+          "current_sample": 18233,
           "eta_band": "30d_full_review",
-          "evaluations": 16453,
+          "evaluations": 18233,
           "strategy_id": "crypto-momentum"
         },
         {

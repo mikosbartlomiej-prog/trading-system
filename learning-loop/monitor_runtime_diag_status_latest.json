@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:38:32.601037+00:00",
+  "generated_at": "2026-12-16T15:34:35.558803+00:00",
   "builder_version": "v3.25.0",
   "view_mode": "synthesized",
   "hard_safety": {
@@ -17,17 +17,17 @@
       "learning-loop/opportunity_ledger/2026-12-11.jsonl",
       "learning-loop/opportunity_ledger/2026-12-10.jsonl"
     ],
-    "total_rows": 16774,
+    "total_rows": 18554,
     "earliest_record": "2026-12-10T00:01:13.856712+00:00",
-    "latest_record": "2026-12-16T00:35:50.577397+00:00",
+    "latest_record": "2026-12-16T15:30:57.599695+00:00",
     "per_monitor": {
       "crypto-monitor": {
-        "RAN": 16774,
+        "RAN": 18554,
         "INPUT_EMPTY": 0,
-        "NO_SIGNAL": 16668,
+        "NO_SIGNAL": 18448,
         "SIGNAL_DETECTED": 106,
-        "EMIT_ATTEMPTED": 16774,
-        "EMIT_SUCCESS": 16774,
+        "EMIT_ATTEMPTED": 18554,
+        "EMIT_SUCCESS": 18554,
         "EMIT_FAILED": 0,
         "UNKNOWN": 0
       }
