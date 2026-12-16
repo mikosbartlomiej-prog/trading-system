@@ -1,5 +1,5 @@
 {
-  "_last_writer": "heartbeat",
+  "_last_writer": "pre-open-planner",
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
@@ -154,167 +154,148 @@
   "pre_open_plan": {
     "confidence_caps_per_strategy": {},
     "confidence_caps_per_symbol": {
-      "AAPL": 0.65,
       "ADBE": 0.0,
-      "AMZN": 0.0,
-      "AVGO": 0.0,
+      "AMD": 0.0,
+      "AMZN": 0.65,
+      "AVGO": 0.65,
+      "AXON": 0.65,
       "BA": 0.65,
-      "CRM": 0.0,
-      "CRWD": 0.65,
-      "CVX": 0.0,
-      "DFEN": 0.0,
+      "CRM": 0.65,
+      "DFEN": 0.65,
       "FAS": 0.0,
       "FAZ": 0.0,
-      "GOOGL": 0.0,
-      "INTU": 0.65,
-      "ITA": 0.0,
-      "KTOS": 0.65,
-      "LDOS": 0.0,
+      "GD": 0.65,
+      "GOOGL": 0.65,
+      "KTOS": 0.0,
+      "LDOS": 0.65,
       "META": 0.0,
-      "MSFT": 0.0,
-      "NOC": 0.0,
+      "NOC": 0.65,
       "NOW": 0.65,
-      "NVDA": 0.0,
+      "NVDA": 0.65,
       "ORCL": 0.65,
-      "OXY": 0.65,
-      "PANW": 0.0,
+      "PANW": 0.65,
+      "PLTR": 0.65,
       "QQQ": 0.65,
-      "RTX": 0.0,
-      "SMH": 0.0,
+      "SLV": 0.65,
+      "SMH": 0.65,
       "SOXL": 0.0,
       "SOXS": 0.0,
       "SPXL": 0.0,
       "SPXS": 0.0,
       "SPXU": 0.0,
       "SQQQ": 0.0,
-      "TNA": 0.0,
+      "TNA": 0.65,
       "TQQQ": 0.0,
-      "TSLA": 0.0,
-      "TZA": 0.0,
+      "TSLA": 0.65,
+      "TZA": 0.65,
       "UPRO": 0.0,
-      "USO": 0.65,
-      "XAR": 0.0,
-      "XLE": 0.65,
-      "XOM": 0.0
+      "USO": 0.65
     },
     "daily_experiment_objectives": [
       "validate fills against paper expectations",
       "monitor for stale-data symbols flagged in plan",
-      "avoid entries on 31 gap-flagged symbols"
+      "avoid entries on 14 gap-flagged symbols"
     ],
     "do_not_trade_list": [
       "ADBE",
-      "AMZN",
-      "AVGO",
-      "CRM",
-      "CVX",
-      "DFEN",
+      "AMD",
       "FAS",
       "FAZ",
-      "GOOGL",
-      "ITA",
-      "LDOS",
+      "KTOS",
       "META",
-      "MSFT",
-      "NOC",
-      "NVDA",
-      "PANW",
-      "RTX",
-      "SMH",
       "SOXL",
       "SOXS",
       "SPXL",
       "SPXS",
       "SPXU",
       "SQQQ",
-      "TNA",
       "TQQQ",
-      "TSLA",
-      "TZA",
-      "UPRO",
-      "XAR",
-      "XOM"
+      "UPRO"
     ],
     "event_risk_warnings": [],
     "expected_regime": "NEUTRAL",
     "gap_warnings": [
-      "AAPL:GAP_UP_WEAK_PRE_OPEN",
-      "ADBE:GAP_UP_STRONG_PRE_OPEN",
-      "AMZN:GAP_UP_STRONG_PRE_OPEN",
-      "AVGO:GAP_UP_STRONG_PRE_OPEN",
-      "BA:GAP_UP_WEAK_PRE_OPEN",
-      "CRM:GAP_UP_STRONG_PRE_OPEN",
-      "CRWD:GAP_DOWN_WEAK_PRE_OPEN",
-      "CVX:GAP_UP_STRONG_PRE_OPEN",
-      "DFEN:GAP_UP_STRONG_PRE_OPEN",
-      "FAS:GAP_UP_STRONG_PRE_OPEN",
-      "FAZ:GAP_DOWN_STRONG_PRE_OPEN",
-      "GOOGL:GAP_UP_STRONG_PRE_OPEN",
-      "INTU:GAP_UP_WEAK_PRE_OPEN",
-      "ITA:GAP_UP_STRONG_PRE_OPEN",
-      "KTOS:GAP_UP_WEAK_PRE_OPEN",
-      "LDOS:GAP_UP_STRONG_PRE_OPEN",
-      "META:GAP_UP_STRONG_PRE_OPEN",
-      "MSFT:GAP_UP_STRONG_PRE_OPEN",
-      "NOC:GAP_UP_STRONG_PRE_OPEN",
+      "ADBE:GAP_DOWN_STRONG_PRE_OPEN",
+      "AMD:GAP_DOWN_STRONG_PRE_OPEN",
+      "AMZN:GAP_DOWN_WEAK_PRE_OPEN",
+      "AVGO:GAP_UP_WEAK_PRE_OPEN",
+      "AXON:GAP_DOWN_WEAK_PRE_OPEN",
+      "BA:GAP_DOWN_WEAK_PRE_OPEN",
+      "CRM:GAP_UP_WEAK_PRE_OPEN",
+      "DFEN:GAP_UP_WEAK_PRE_OPEN",
+      "FAS:GAP_DOWN_STRONG_PRE_OPEN",
+      "FAZ:GAP_UP_STRONG_PRE_OPEN",
+      "GD:GAP_DOWN_WEAK_PRE_OPEN",
+      "GOOGL:GAP_DOWN_WEAK_PRE_OPEN",
+      "KTOS:GAP_UP_STRONG_PRE_OPEN",
+      "LDOS:GAP_DOWN_WEAK_PRE_OPEN",
+      "META:GAP_DOWN_STRONG_PRE_OPEN",
+      "NOC:GAP_UP_WEAK_PRE_OPEN",
       "NOW:GAP_UP_WEAK_PRE_OPEN",
-      "NVDA:GAP_UP_STRONG_PRE_OPEN",
+      "NVDA:GAP_DOWN_WEAK_PRE_OPEN",
       "ORCL:GAP_DOWN_WEAK_PRE_OPEN",
-      "OXY:GAP_UP_WEAK_PRE_OPEN",
-      "PANW:GAP_DOWN_STRONG_PRE_OPEN",
-      "QQQ:GAP_UP_WEAK_PRE_OPEN",
-      "RTX:GAP_UP_STRONG_PRE_OPEN",
-      "SMH:GAP_UP_STRONG_PRE_OPEN",
-      "SOXL:GAP_UP_STRONG_PRE_OPEN",
-      "SOXS:GAP_DOWN_STRONG_PRE_OPEN",
-      "SPXL:GAP_UP_STRONG_PRE_OPEN",
-      "SPXS:GAP_DOWN_STRONG_PRE_OPEN",
-      "SPXU:GAP_DOWN_STRONG_PRE_OPEN",
-      "SQQQ:GAP_DOWN_STRONG_PRE_OPEN",
-      "TNA:GAP_UP_STRONG_PRE_OPEN",
-      "TQQQ:GAP_UP_STRONG_PRE_OPEN",
-      "TSLA:GAP_UP_STRONG_PRE_OPEN",
-      "TZA:GAP_DOWN_STRONG_PRE_OPEN",
-      "UPRO:GAP_UP_STRONG_PRE_OPEN",
-      "USO:GAP_UP_WEAK_PRE_OPEN",
-      "XAR:GAP_UP_STRONG_PRE_OPEN",
-      "XLE:GAP_UP_WEAK_PRE_OPEN",
-      "XOM:GAP_UP_STRONG_PRE_OPEN"
+      "PANW:GAP_DOWN_WEAK_PRE_OPEN",
+      "PLTR:GAP_DOWN_WEAK_PRE_OPEN",
+      "QQQ:GAP_DOWN_WEAK_PRE_OPEN",
+      "SLV:GAP_DOWN_WEAK_PRE_OPEN",
+      "SMH:GAP_DOWN_WEAK_PRE_OPEN",
+      "SOXL:GAP_DOWN_STRONG_PRE_OPEN",
+      "SOXS:GAP_UP_STRONG_PRE_OPEN",
+      "SPXL:GAP_DOWN_STRONG_PRE_OPEN",
+      "SPXS:GAP_UP_STRONG_PRE_OPEN",
+      "SPXU:GAP_UP_STRONG_PRE_OPEN",
+      "SQQQ:GAP_UP_STRONG_PRE_OPEN",
+      "TNA:GAP_DOWN_WEAK_PRE_OPEN",
+      "TQQQ:GAP_DOWN_STRONG_PRE_OPEN",
+      "TSLA:GAP_UP_WEAK_PRE_OPEN",
+      "TZA:GAP_UP_WEAK_PRE_OPEN",
+      "UPRO:GAP_DOWN_STRONG_PRE_OPEN",
+      "USO:GAP_DOWN_WEAK_PRE_OPEN"
     ],
-    "generated_at": "2026-12-16T06:14:13Z",
+    "generated_at": "2026-12-16T21:29:40Z",
     "high_risk_symbols": [
-      "AAPL",
+      "AMZN",
+      "AVGO",
+      "AXON",
       "BA",
-      "CRWD",
-      "INTU",
-      "KTOS",
+      "CRM",
+      "DFEN",
+      "GD",
+      "GOOGL",
+      "LDOS",
+      "NOC",
       "NOW",
+      "NVDA",
       "ORCL",
-      "OXY",
+      "PANW",
+      "PLTR",
       "QQQ",
-      "USO",
-      "XLE"
+      "SLV",
+      "SMH",
+      "TNA",
+      "TSLA",
+      "TZA",
+      "USO"
     ],
     "liquidity_warnings": [],
     "observe_only_list": [],
     "per_symbol": {
       "AAPL": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.013016320558439959,
-        "generated_at": "2026-12-16T06:13:40Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.013 vwap=332.1441243489583 rel_vol=None direction_changes=29 → GAP_UP_WEAK_PRE_OPEN",
+        "gap_pct": -0.004394202259815576,
+        "generated_at": "2026-12-16T21:28:57Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.004 vwap=325.51172892252606 rel_vol=None direction_changes=37 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "AAPL",
         "warnings": [
-          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "AAVE/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:40Z",
+        "generated_at": "2026-12-16T21:28:58Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -327,10 +308,10 @@
       },
       "ADBE": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.02160415622456425,
-        "generated_at": "2026-12-16T06:13:42Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.022 vwap=202.82999674479166 rel_vol=None direction_changes=22 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.025911097052354726,
+        "generated_at": "2026-12-16T21:29:00Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.026 vwap=196.2683308919271 rel_vol=None direction_changes=28 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "ADBE",
         "warnings": [
@@ -340,33 +321,34 @@
       },
       "AMD": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.004509550998976273,
-        "generated_at": "2026-12-16T06:13:42Z",
-        "label": "FLAT_PRE_OPEN",
-        "rationale": "gap=+0.005 vwap=414.9200032552083 rel_vol=None direction_changes=31 → FLAT_PRE_OPEN",
+        "gap_pct": -0.027427112139915586,
+        "generated_at": "2026-12-16T21:29:01Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.027 vwap=442.2364095052083 rel_vol=None direction_changes=28 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "AMD",
         "warnings": [
+          "pre_market_gap_strong",
           "pre_market_choppy_direction_changes"
         ]
       },
       "AMZN": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.02546627434478624,
-        "generated_at": "2026-12-16T06:13:42Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.025 vwap=257.9533284505208 rel_vol=None direction_changes=34 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.01139490258858866,
+        "generated_at": "2026-12-16T21:29:01Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.011 vwap=247.9659322102865 rel_vol=None direction_changes=27 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "AMZN",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "AVAX/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:42Z",
+        "generated_at": "2026-12-16T21:29:01Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -379,33 +361,35 @@
       },
       "AVGO": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.023179347874628456,
-        "generated_at": "2026-12-16T06:13:43Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.023 vwap=356.01999918619794 rel_vol=None direction_changes=23 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.01033878652426801,
+        "generated_at": "2026-12-16T21:29:04Z",
+        "label": "GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.010 vwap=363.01500447591144 rel_vol=None direction_changes=34 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "AVGO",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "AXON": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.0026789131266743496,
-        "generated_at": "2026-12-16T06:13:43Z",
-        "label": "FLAT_PRE_OPEN",
-        "rationale": "gap=+0.003 vwap=394.663330078125 rel_vol=None direction_changes=0 → FLAT_PRE_OPEN",
+        "gap_pct": -0.00907786588854652,
+        "generated_at": "2026-12-16T21:29:04Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.009 vwap=387.9116719563802 rel_vol=None direction_changes=0 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "AXON",
-        "warnings": []
+        "warnings": [
+          "pre_market_gap_weak"
+        ]
       },
       "BA": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.013517992596671774,
-        "generated_at": "2026-12-16T06:13:43Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.014 vwap=151.84333292643228 rel_vol=None direction_changes=33 → GAP_UP_WEAK_PRE_OPEN",
+        "gap_pct": -0.007907481880804017,
+        "generated_at": "2026-12-16T21:29:04Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.008 vwap=149.4800008138021 rel_vol=None direction_changes=32 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "BA",
         "warnings": [
@@ -416,7 +400,7 @@
       "BCH/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:43Z",
+        "generated_at": "2026-12-16T21:29:05Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -430,7 +414,7 @@
       "BTC/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:45Z",
+        "generated_at": "2026-12-16T21:29:06Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -444,7 +428,7 @@
       "CACI": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:47Z",
+        "generated_at": "2026-12-16T21:29:08Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "yahoo",
@@ -455,59 +439,57 @@
       },
       "CRM": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.021713520946747642,
-        "generated_at": "2026-12-16T06:13:47Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.022 vwap=164.99666849772134 rel_vol=None direction_changes=17 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.01748009883996212,
+        "generated_at": "2026-12-16T21:29:08Z",
+        "label": "GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.017 vwap=159.21000162760416 rel_vol=None direction_changes=37 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "CRM",
-        "warnings": [
-          "pre_market_gap_strong",
-          "pre_market_choppy_direction_changes"
-        ]
-      },
-      "CRWD": {
-        "confidence_adjustment": 0.0,
-        "gap_pct": -0.01423949536896575,
-        "generated_at": "2026-12-16T06:13:47Z",
-        "label": "GAP_DOWN_WEAK_PRE_OPEN",
-        "rationale": "gap=-0.014 vwap=229.54500325520834 rel_vol=None direction_changes=35 → GAP_DOWN_WEAK_PRE_OPEN",
-        "source": "yahoo",
-        "symbol": "CRWD",
         "warnings": [
           "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
+      "CRWD": {
+        "confidence_adjustment": 0.0,
+        "gap_pct": -0.003318424707675277,
+        "generated_at": "2026-12-16T21:29:08Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.003 vwap=235.82333374023438 rel_vol=None direction_changes=32 → FLAT_PRE_OPEN",
+        "source": "yahoo",
+        "symbol": "CRWD",
+        "warnings": [
+          "pre_market_choppy_direction_changes"
+        ]
+      },
       "CVX": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.02047529442249941,
-        "generated_at": "2026-12-16T06:13:47Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.020 vwap=194.63666280110678 rel_vol=None direction_changes=13 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.0005062178535500744,
+        "generated_at": "2026-12-16T21:29:09Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.001 vwap=192.18416849772134 rel_vol=None direction_changes=9 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "CVX",
         "warnings": [
-          "pre_market_gap_strong",
           "pre_market_choppy_direction_changes"
         ]
       },
       "DFEN": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.06765911564445097,
-        "generated_at": "2026-12-16T06:13:47Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.068 vwap=51.97666549682617 rel_vol=None direction_changes=1 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.008392524431925192,
+        "generated_at": "2026-12-16T21:29:09Z",
+        "label": "GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.008 vwap=46.81366729736328 rel_vol=None direction_changes=0 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "DFEN",
         "warnings": [
-          "pre_market_gap_strong"
+          "pre_market_gap_weak"
         ]
       },
       "DOT/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:47Z",
+        "generated_at": "2026-12-16T21:29:09Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -521,7 +503,7 @@
       "ETH/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:50Z",
+        "generated_at": "2026-12-16T21:29:11Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -534,10 +516,10 @@
       },
       "FAS": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.045877246626570584,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.046 vwap=136.2800038655599 rel_vol=None direction_changes=5 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.033352184349442995,
+        "generated_at": "2026-12-16T21:29:12Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.033 vwap=128.74999491373697 rel_vol=None direction_changes=6 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "FAS",
         "warnings": [
@@ -547,10 +529,10 @@
       },
       "FAZ": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.04054384738464739,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.041 vwap=38.730000813802086 rel_vol=None direction_changes=12 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": 0.030746006196545023,
+        "generated_at": "2026-12-16T21:29:13Z",
+        "label": "GAP_UP_STRONG_PRE_OPEN",
+        "rationale": "gap=+0.031 vwap=40.875 rel_vol=None direction_changes=16 → GAP_UP_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "FAZ",
         "warnings": [
@@ -560,22 +542,22 @@
       },
       "GD": {
         "confidence_adjustment": 0.0,
-        "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "INSUFFICIENT_DATA",
-        "rationale": "pre_market_data_unavailable_normal_session",
+        "gap_pct": -0.01232624184125953,
+        "generated_at": "2026-12-16T21:29:13Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.012 vwap=354.7083333333333 rel_vol=None direction_changes=2 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "GD",
         "warnings": [
-          "no_data"
+          "pre_market_gap_weak"
         ]
       },
       "GLD": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.004747136827592813,
-        "generated_at": "2026-12-16T06:13:52Z",
+        "gap_pct": -0.0037004316575276713,
+        "generated_at": "2026-12-16T21:29:13Z",
         "label": "FLAT_PRE_OPEN",
-        "rationale": "gap=-0.005 vwap=337.38999430338544 rel_vol=None direction_changes=31 → FLAT_PRE_OPEN",
+        "rationale": "gap=-0.004 vwap=333.7663269042969 rel_vol=None direction_changes=28 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "GLD",
         "warnings": [
@@ -584,70 +566,68 @@
       },
       "GOOGL": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.0240389645051954,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.024 vwap=269.25 rel_vol=None direction_changes=33 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.014260237601119283,
+        "generated_at": "2026-12-16T21:29:14Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.014 vwap=262.3350016276042 rel_vol=None direction_changes=35 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "GOOGL",
-        "warnings": [
-          "pre_market_gap_strong",
-          "pre_market_choppy_direction_changes"
-        ]
-      },
-      "INTU": {
-        "confidence_adjustment": 0.0,
-        "gap_pct": 0.006336335807878356,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.006 vwap=276.2043050130208 rel_vol=None direction_changes=1 → GAP_UP_WEAK_PRE_OPEN",
-        "source": "yahoo",
-        "symbol": "INTU",
-        "warnings": [
-          "pre_market_gap_weak"
-        ]
-      },
-      "ITA": {
-        "confidence_adjustment": 0.0,
-        "gap_pct": 0.022831093105132635,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.023 vwap=72.81499989827473 rel_vol=None direction_changes=1 → GAP_UP_STRONG_PRE_OPEN",
-        "source": "yahoo",
-        "symbol": "ITA",
-        "warnings": [
-          "pre_market_gap_strong"
-        ]
-      },
-      "KTOS": {
-        "confidence_adjustment": 0.0,
-        "gap_pct": 0.010769183819110576,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.011 vwap=32.93333180745443 rel_vol=None direction_changes=7 → GAP_UP_WEAK_PRE_OPEN",
-        "source": "yahoo",
-        "symbol": "KTOS",
         "warnings": [
           "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
+      "INTU": {
+        "confidence_adjustment": 0.0,
+        "gap_pct": -0.003444366607660331,
+        "generated_at": "2026-12-16T21:29:14Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.003 vwap=268.95166015625 rel_vol=None direction_changes=9 → FLAT_PRE_OPEN",
+        "source": "yahoo",
+        "symbol": "INTU",
+        "warnings": [
+          "pre_market_choppy_direction_changes"
+        ]
+      },
+      "ITA": {
+        "confidence_adjustment": 0.0,
+        "gap_pct": 0.0017111079423927642,
+        "generated_at": "2026-12-16T21:29:14Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=+0.002 vwap=70.3566665649414 rel_vol=None direction_changes=0 → FLAT_PRE_OPEN",
+        "source": "yahoo",
+        "symbol": "ITA",
+        "warnings": []
+      },
+      "KTOS": {
+        "confidence_adjustment": 0.0,
+        "gap_pct": 0.022835394862036118,
+        "generated_at": "2026-12-16T21:29:14Z",
+        "label": "GAP_UP_STRONG_PRE_OPEN",
+        "rationale": "gap=+0.023 vwap=32.36973317464193 rel_vol=None direction_changes=13 → GAP_UP_STRONG_PRE_OPEN",
+        "source": "yahoo",
+        "symbol": "KTOS",
+        "warnings": [
+          "pre_market_gap_strong",
+          "pre_market_choppy_direction_changes"
+        ]
+      },
       "LDOS": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.036029652894538494,
-        "generated_at": "2026-12-16T06:13:52Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.036 vwap=140.00333150227866 rel_vol=None direction_changes=0 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.009067777821200055,
+        "generated_at": "2026-12-16T21:29:16Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.009 vwap=132.58499654134116 rel_vol=None direction_changes=0 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "LDOS",
         "warnings": [
-          "pre_market_gap_strong"
+          "pre_market_gap_weak"
         ]
       },
       "LINK/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:53Z",
+        "generated_at": "2026-12-16T21:29:16Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -660,20 +640,20 @@
       },
       "LMT": {
         "confidence_adjustment": 0.0,
-        "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:56Z",
-        "label": "INSUFFICIENT_DATA",
-        "rationale": "pre_market_data_unavailable_normal_session",
+        "gap_pct": 0.00034575016262258925,
+        "generated_at": "2026-12-16T21:29:20Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=+0.000 vwap=578.7766520182291 rel_vol=None direction_changes=8 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "LMT",
         "warnings": [
-          "no_data"
+          "pre_market_choppy_direction_changes"
         ]
       },
       "LTC/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:56Z",
+        "generated_at": "2026-12-16T21:29:20Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -687,7 +667,7 @@
       "MATIC/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:13:59Z",
+        "generated_at": "2026-12-16T21:29:23Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -700,10 +680,10 @@
       },
       "META": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.022219483245596344,
-        "generated_at": "2026-12-16T06:14:02Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.022 vwap=671.989990234375 rel_vol=None direction_changes=27 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.02160854435036013,
+        "generated_at": "2026-12-16T21:29:25Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.022 vwap=664.4470011393229 rel_vol=None direction_changes=31 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "META",
         "warnings": [
@@ -713,35 +693,34 @@
       },
       "MSFT": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.02860257950403561,
-        "generated_at": "2026-12-16T06:14:02Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.029 vwap=434.9033304850261 rel_vol=None direction_changes=27 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.0002134811854454899,
+        "generated_at": "2026-12-16T21:29:25Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.000 vwap=422.3033243815105 rel_vol=None direction_changes=42 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "MSFT",
         "warnings": [
-          "pre_market_gap_strong",
           "pre_market_choppy_direction_changes"
         ]
       },
       "NOC": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.029388040246008638,
-        "generated_at": "2026-12-16T06:14:02Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.029 vwap=574.6133422851562 rel_vol=None direction_changes=1 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.012114347549803025,
+        "generated_at": "2026-12-16T21:29:26Z",
+        "label": "GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.012 vwap=551.1166585286459 rel_vol=None direction_changes=0 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "NOC",
         "warnings": [
-          "pre_market_gap_strong"
+          "pre_market_gap_weak"
         ]
       },
       "NOW": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.01636902392527577,
-        "generated_at": "2026-12-16T06:14:03Z",
+        "gap_pct": 0.010802310063675368,
+        "generated_at": "2026-12-16T21:29:26Z",
         "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.016 vwap=78.74499766031902 rel_vol=None direction_changes=34 → GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.011 vwap=76.83333333333333 rel_vol=None direction_changes=34 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "NOW",
         "warnings": [
@@ -751,23 +730,23 @@
       },
       "NVDA": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.026160859797669234,
-        "generated_at": "2026-12-16T06:14:03Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.026 vwap=122.64129892985027 rel_vol=None direction_changes=28 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.005915807472599766,
+        "generated_at": "2026-12-16T21:29:26Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.006 vwap=122.19400024414062 rel_vol=None direction_changes=21 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "NVDA",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "ORCL": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.017899959020056703,
-        "generated_at": "2026-12-16T06:14:03Z",
+        "gap_pct": -0.005159256912554498,
+        "generated_at": "2026-12-16T21:29:27Z",
         "label": "GAP_DOWN_WEAK_PRE_OPEN",
-        "rationale": "gap=-0.018 vwap=104.91666920979817 rel_vol=None direction_changes=31 → GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.005 vwap=112.1449966430664 rel_vol=None direction_changes=35 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "ORCL",
         "warnings": [
@@ -777,48 +756,48 @@
       },
       "OXY": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.016509914099235863,
-        "generated_at": "2026-12-16T06:14:03Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.017 vwap=48.51333363850912 rel_vol=None direction_changes=23 → GAP_UP_WEAK_PRE_OPEN",
+        "gap_pct": -0.0037243632137614743,
+        "generated_at": "2026-12-16T21:29:27Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.004 vwap=48.143333435058594 rel_vol=None direction_changes=18 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "OXY",
         "warnings": [
-          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "PANW": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.021813329558346004,
-        "generated_at": "2026-12-16T06:14:03Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.022 vwap=432.51332600911456 rel_vol=None direction_changes=31 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": -0.01721356744858325,
+        "generated_at": "2026-12-16T21:29:27Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.017 vwap=449.41666666666674 rel_vol=None direction_changes=23 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "PANW",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "PLTR": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.0012360622162322513,
-        "generated_at": "2026-12-16T06:14:03Z",
-        "label": "FLAT_PRE_OPEN",
-        "rationale": "gap=+0.001 vwap=178.9366709391276 rel_vol=None direction_changes=30 → FLAT_PRE_OPEN",
+        "gap_pct": -0.014490399565075094,
+        "generated_at": "2026-12-16T21:29:28Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.014 vwap=180.08466084798178 rel_vol=None direction_changes=38 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "PLTR",
         "warnings": [
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "QQQ": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.018918197370206592,
-        "generated_at": "2026-12-16T06:14:03Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.019 vwap=638.1066487630209 rel_vol=None direction_changes=25 → GAP_UP_WEAK_PRE_OPEN",
+        "gap_pct": -0.007167220992447391,
+        "generated_at": "2026-12-16T21:29:28Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.007 vwap=634.9016723632812 rel_vol=None direction_changes=26 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "QQQ",
         "warnings": [
@@ -828,20 +807,18 @@
       },
       "RTX": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.031608487909664154,
-        "generated_at": "2026-12-16T06:14:03Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.032 vwap=205.81500244140625 rel_vol=None direction_changes=1 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.0003052906899551017,
+        "generated_at": "2026-12-16T21:29:29Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.000 vwap=196.12000020345053 rel_vol=None direction_changes=2 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "RTX",
-        "warnings": [
-          "pre_market_gap_strong"
-        ]
+        "warnings": []
       },
       "SAIC": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:14:03Z",
+        "generated_at": "2026-12-16T21:29:30Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "yahoo",
@@ -852,33 +829,34 @@
       },
       "SLV": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.004146143944654629,
-        "generated_at": "2026-12-16T06:14:04Z",
-        "label": "FLAT_PRE_OPEN",
-        "rationale": "gap=-0.004 vwap=38.38666661580404 rel_vol=None direction_changes=31 → FLAT_PRE_OPEN",
+        "gap_pct": -0.006538495871542747,
+        "generated_at": "2026-12-16T21:29:30Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.007 vwap=37.981666564941406 rel_vol=None direction_changes=27 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SLV",
         "warnings": [
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "SMH": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.027105529417016702,
-        "generated_at": "2026-12-16T06:14:04Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.027 vwap=419.5266621907552 rel_vol=None direction_changes=31 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.006842407553033087,
+        "generated_at": "2026-12-16T21:29:30Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.007 vwap=428.5799967447917 rel_vol=None direction_changes=28 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SMH",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "SOL/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:14:04Z",
+        "generated_at": "2026-12-16T21:29:31Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -891,10 +869,10 @@
       },
       "SOXL": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.08290734656657094,
-        "generated_at": "2026-12-16T06:14:07Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.083 vwap=32.23766644795736 rel_vol=None direction_changes=32 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.024878336871308238,
+        "generated_at": "2026-12-16T21:29:32Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.025 vwap=35.02166748046875 rel_vol=None direction_changes=28 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SOXL",
         "warnings": [
@@ -904,10 +882,10 @@
       },
       "SOXS": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.07973205751208536,
-        "generated_at": "2026-12-16T06:14:07Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.080 vwap=50.84409968058268 rel_vol=None direction_changes=32 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": 0.036352892255934945,
+        "generated_at": "2026-12-16T21:29:33Z",
+        "label": "GAP_UP_STRONG_PRE_OPEN",
+        "rationale": "gap=+0.036 vwap=45.70293426513672 rel_vol=None direction_changes=28 → GAP_UP_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SOXS",
         "warnings": [
@@ -917,10 +895,10 @@
       },
       "SPXL": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.05657039549761116,
-        "generated_at": "2026-12-16T06:14:07Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.057 vwap=197.27333068847656 rel_vol=None direction_changes=30 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.020612168039735822,
+        "generated_at": "2026-12-16T21:29:33Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.021 vwap=188.8433634440104 rel_vol=None direction_changes=25 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SPXL",
         "warnings": [
@@ -930,10 +908,10 @@
       },
       "SPXS": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.05264766565841899,
-        "generated_at": "2026-12-16T06:14:07Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.053 vwap=30.94806671142578 rel_vol=None direction_changes=25 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": 0.022461236786593463,
+        "generated_at": "2026-12-16T21:29:33Z",
+        "label": "GAP_UP_STRONG_PRE_OPEN",
+        "rationale": "gap=+0.022 vwap=32.28333282470703 rel_vol=None direction_changes=25 → GAP_UP_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SPXS",
         "warnings": [
@@ -943,10 +921,10 @@
       },
       "SPXU": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.051541184993894665,
-        "generated_at": "2026-12-16T06:14:07Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.052 vwap=43.456298828125 rel_vol=None direction_changes=25 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": 0.021934740991238336,
+        "generated_at": "2026-12-16T21:29:34Z",
+        "label": "GAP_UP_STRONG_PRE_OPEN",
+        "rationale": "gap=+0.022 vwap=45.35499954223633 rel_vol=None direction_changes=27 → GAP_UP_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SPXU",
         "warnings": [
@@ -956,10 +934,10 @@
       },
       "SQQQ": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.0556322956818945,
-        "generated_at": "2026-12-16T06:14:08Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.056 vwap=47.926666259765625 rel_vol=None direction_changes=27 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": 0.02264148384270172,
+        "generated_at": "2026-12-16T21:29:34Z",
+        "label": "GAP_UP_STRONG_PRE_OPEN",
+        "rationale": "gap=+0.023 vwap=48.6499989827474 rel_vol=None direction_changes=27 → GAP_UP_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "SQQQ",
         "warnings": [
@@ -969,10 +947,10 @@
       },
       "TLT": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.0037045848915473346,
-        "generated_at": "2026-12-16T06:14:08Z",
+        "gap_pct": 0.0018361309823424416,
+        "generated_at": "2026-12-16T21:29:34Z",
         "label": "FLAT_PRE_OPEN",
-        "rationale": "gap=-0.004 vwap=82.05166880289714 rel_vol=None direction_changes=19 → FLAT_PRE_OPEN",
+        "rationale": "gap=+0.002 vwap=81.7833023071289 rel_vol=None direction_changes=31 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "TLT",
         "warnings": [
@@ -981,23 +959,23 @@
       },
       "TNA": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.05491275629721392,
-        "generated_at": "2026-12-16T06:14:08Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.055 vwap=45.898999532063804 rel_vol=None direction_changes=28 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.016179802712429775,
+        "generated_at": "2026-12-16T21:29:35Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.016 vwap=43.836666107177734 rel_vol=None direction_changes=25 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "TNA",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "TQQQ": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.05803520470256778,
-        "generated_at": "2026-12-16T06:14:08Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.058 vwap=45.35166676839193 rel_vol=None direction_changes=25 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.02034756164953567,
+        "generated_at": "2026-12-16T21:29:35Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.020 vwap=44.631666819254555 rel_vol=None direction_changes=26 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "TQQQ",
         "warnings": [
@@ -1007,34 +985,34 @@
       },
       "TSLA": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.021109296888867465,
-        "generated_at": "2026-12-16T06:14:08Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.021 vwap=374.7566630045573 rel_vol=None direction_changes=26 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.006946338092116575,
+        "generated_at": "2026-12-16T21:29:35Z",
+        "label": "GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.007 vwap=367.79832967122394 rel_vol=None direction_changes=29 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "TSLA",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "TZA": {
         "confidence_adjustment": 0.0,
-        "gap_pct": -0.051144252041672535,
-        "generated_at": "2026-12-16T06:14:08Z",
-        "label": "GAP_DOWN_STRONG_PRE_OPEN",
-        "rationale": "gap=-0.051 vwap=54.78666687011719 rel_vol=None direction_changes=24 → GAP_DOWN_STRONG_PRE_OPEN",
+        "gap_pct": 0.016632431476278735,
+        "generated_at": "2026-12-16T21:29:36Z",
+        "label": "GAP_UP_WEAK_PRE_OPEN",
+        "rationale": "gap=+0.017 vwap=57.29966735839844 rel_vol=None direction_changes=21 → GAP_UP_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "TZA",
         "warnings": [
-          "pre_market_gap_strong",
+          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "UNI/USD": {
         "confidence_adjustment": 0.0,
         "gap_pct": null,
-        "generated_at": "2026-12-16T06:14:09Z",
+        "generated_at": "2026-12-16T21:29:36Z",
         "label": "INSUFFICIENT_DATA",
         "rationale": "pre_market_data_unavailable_normal_session",
         "source": "unavailable",
@@ -1047,10 +1025,10 @@
       },
       "UPRO": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.056071120546562055,
-        "generated_at": "2026-12-16T06:14:12Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.056 vwap=108.17666625976562 rel_vol=None direction_changes=27 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": -0.021759682820445568,
+        "generated_at": "2026-12-16T21:29:38Z",
+        "label": "GAP_DOWN_STRONG_PRE_OPEN",
+        "rationale": "gap=-0.022 vwap=103.56999969482422 rel_vol=None direction_changes=25 → GAP_DOWN_STRONG_PRE_OPEN",
         "source": "yahoo",
         "symbol": "UPRO",
         "warnings": [
@@ -1060,10 +1038,10 @@
       },
       "USO": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.009027343481692535,
-        "generated_at": "2026-12-16T06:14:12Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.009 vwap=128.49646504720053 rel_vol=None direction_changes=28 → GAP_UP_WEAK_PRE_OPEN",
+        "gap_pct": -0.010197195512252994,
+        "generated_at": "2026-12-16T21:29:39Z",
+        "label": "GAP_DOWN_WEAK_PRE_OPEN",
+        "rationale": "gap=-0.010 vwap=130.9766642252604 rel_vol=None direction_changes=33 → GAP_DOWN_WEAK_PRE_OPEN",
         "source": "yahoo",
         "symbol": "USO",
         "warnings": [
@@ -1073,51 +1051,45 @@
       },
       "WDAY": {
         "confidence_adjustment": 0.0,
-        "gap_pct": null,
-        "generated_at": "2026-12-16T06:14:12Z",
-        "label": "INSUFFICIENT_DATA",
-        "rationale": "pre_market_data_unavailable_normal_session",
+        "gap_pct": -0.0009981323166037047,
+        "generated_at": "2026-12-16T21:29:39Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=-0.001 vwap=159.42666625976562 rel_vol=None direction_changes=0 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "WDAY",
-        "warnings": [
-          "no_data"
-        ]
+        "warnings": []
       },
       "XAR": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.02348583972541533,
-        "generated_at": "2026-12-16T06:14:13Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.023 vwap=232.32999674479166 rel_vol=None direction_changes=2 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.0003565806801846869,
+        "generated_at": "2026-12-16T21:29:39Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=+0.000 vwap=225.11666870117188 rel_vol=None direction_changes=1 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "XAR",
-        "warnings": [
-          "pre_market_gap_strong"
-        ]
+        "warnings": []
       },
       "XLE": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.016947642769527173,
-        "generated_at": "2026-12-16T06:14:13Z",
-        "label": "GAP_UP_WEAK_PRE_OPEN",
-        "rationale": "gap=+0.017 vwap=57.75833257039388 rel_vol=None direction_changes=28 → GAP_UP_WEAK_PRE_OPEN",
+        "gap_pct": 0.001048921705125879,
+        "generated_at": "2026-12-16T21:29:40Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=+0.001 vwap=57.166665395100914 rel_vol=None direction_changes=29 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "XLE",
         "warnings": [
-          "pre_market_gap_weak",
           "pre_market_choppy_direction_changes"
         ]
       },
       "XOM": {
         "confidence_adjustment": 0.0,
-        "gap_pct": 0.02076164534051884,
-        "generated_at": "2026-12-16T06:14:13Z",
-        "label": "GAP_UP_STRONG_PRE_OPEN",
-        "rationale": "gap=+0.021 vwap=149.22000630696616 rel_vol=None direction_changes=13 → GAP_UP_STRONG_PRE_OPEN",
+        "gap_pct": 0.0014310818334617582,
+        "generated_at": "2026-12-16T21:29:40Z",
+        "label": "FLAT_PRE_OPEN",
+        "rationale": "gap=+0.001 vwap=146.87333170572916 rel_vol=None direction_changes=18 → FLAT_PRE_OPEN",
         "source": "yahoo",
         "symbol": "XOM",
         "warnings": [
-          "pre_market_gap_strong",
           "pre_market_choppy_direction_changes"
         ]
       }
@@ -1131,15 +1103,12 @@
       "CACI",
       "DOT/USD",
       "ETH/USD",
-      "GD",
       "LINK/USD",
-      "LMT",
       "LTC/USD",
       "MATIC/USD",
       "SAIC",
       "SOL/USD",
-      "UNI/USD",
-      "WDAY"
+      "UNI/USD"
     ],
     "strategy_warnings": {},
     "symbols_planned": 64,
