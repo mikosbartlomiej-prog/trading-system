@@ -15,9 +15,9 @@
     },
     "exit-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-18T22:56:08.249398+00:00",
+      "last_seen_iso": "2026-12-18T23:01:04.821416+00:00",
       "last_status": "ok",
-      "pings_today": 5
+      "pings_today": 6
     },
     "options-exit-monitor": {
       "last_message": "",
@@ -46,7 +46,7 @@
     "intraday_peak_pnl": 0.0,
     "intraday_peak_pnl_pct": 0.0,
     "last_action": "noop",
-    "last_update_at": "2026-12-18T22:56:08.245975+00:00",
+    "last_update_at": "2026-12-18T23:01:04.766719+00:00",
     "max_gross_target": 1.5,
     "options_first_reduction": false,
     "peak_at": "2026-12-18T22:31:06.322541+00:00",
