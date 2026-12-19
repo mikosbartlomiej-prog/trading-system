@@ -1,57 +1,11 @@
 {
   "_last_writer": "heartbeat",
   "heartbeat": {
-    "crypto-monitor": {
-      "last_message": "scanned 11 coins",
-<<<<<<< Updated upstream
-      "last_seen_iso": "2026-12-19T22:30:25.664996+00:00",
-=======
-      "last_seen_iso": "2026-12-19T22:31:09.671610+00:00",
->>>>>>> Stashed changes
-      "last_status": "ok",
-      "pings_today": 240
-    },
-    "defense-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-19T22:26:10.504122+00:00",
-      "last_status": "ok",
-      "pings_today": 197
-    },
-    "doj-monitor": {
-      "last_message": "emitted=0",
-      "last_seen_iso": "2026-12-19T20:49:17.754133+00:00",
-      "last_status": "ok",
-      "pings_today": 4
-    },
     "exit-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-19T22:26:05.723743+00:00",
+      "last_seen_iso": "2026-12-19T22:36:02.795848+00:00",
       "last_status": "ok",
-      "pings_today": 214
-    },
-    "geo-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-19T22:31:23.272707+00:00",
-      "last_status": "ok",
-      "pings_today": 44
-    },
-    "options-exit-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-19T22:31:07.374564+00:00",
-      "last_status": "ok",
-      "pings_today": 207
-    },
-    "politician-monitor": {
-      "last_message": "emitted=0",
-      "last_seen_iso": "2026-12-19T20:59:25.217145+00:00",
-      "last_status": "ok",
-      "pings_today": 8
-    },
-    "twitter-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-19T22:31:17.911425+00:00",
-      "last_status": "ok",
-      "pings_today": 234
+      "pings_today": 1
     }
   },
   "intraday_governor": {
@@ -67,26 +21,15 @@
     "intraday_peak_equity": 90504.88,
     "intraday_peak_pnl": 0.0,
     "intraday_peak_pnl_pct": 0.0,
-    "last_action": "noop",
-    "last_update_at": "2026-12-19T22:26:05.720522+00:00",
+    "last_action": "transition_NEW_DAY_to_FLAT",
+    "last_update_at": "2026-12-19T22:36:02.790759+00:00",
     "max_gross_target": 1.5,
     "options_first_reduction": false,
-    "peak_at": "2026-12-19T02:46:06.676084+00:00",
+    "peak_at": "2026-12-19T22:36:02.790759+00:00",
     "pnl_state": "FLAT",
     "profit_floor_usd": 0.0,
     "session_start_equity": 90504.88,
-    "state_entered_at": "2026-12-19T02:46:06.676084+00:00",
+    "state_entered_at": "2026-12-19T22:36:02.790759+00:00",
     "top_giveback_symbols": []
-  },
-  "routine_budget": {
-    "by_routine": {
-      "crypto-curator": 4
-    },
-    "by_tier": {
-      "P2_optional": 4
-    },
-    "date": "2026-12-19",
-    "last_updated": "2026-12-19T22:16:04.795148+00:00",
-    "total": 4
   }
 }
