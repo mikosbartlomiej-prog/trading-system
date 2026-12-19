@@ -1,15 +1,15 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-18T10:44:57.975289+00:00`
-**As of:** `2026-12-18T10:44:57.899299+00:00`
-**Git HEAD:** `2d364d03c2ecd809d9b0ff32f38457ec017ecafe`
+**Generated:** `2026-12-19T10:16:16.605287+00:00`
+**As of:** `2026-12-19T10:16:16.534197+00:00`
+**Git HEAD:** `d5ae1870eea45253d881dfd87a042a1e40eb5f94`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `1316` |
+| Total ledger rows today | `1200` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
 | Observation records today (DO NOT count toward unlock) | `0` |
 
@@ -17,46 +17,44 @@
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 1316 |
+| `crypto-monitor` | 1200 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-breakdown` | 36 |
-| `crypto-momentum` | 1208 |
-| `crypto-oversold-bounce` | 72 |
+| `crypto-momentum` | 1200 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `ETH/USD` | 140 |
-| `BCH/USD` | 140 |
-| `AAVE/USD` | 140 |
-| `BTC/USD` | 128 |
-| `SOL/USD` | 128 |
-| `AVAX/USD` | 128 |
-| `LINK/USD` | 128 |
-| `DOT/USD` | 128 |
-| `LTC/USD` | 128 |
-| `UNI/USD` | 128 |
+| `BTC/USD` | 120 |
+| `ETH/USD` | 120 |
+| `SOL/USD` | 120 |
+| `AVAX/USD` | 120 |
+| `LINK/USD` | 120 |
+| `DOT/USD` | 120 |
+| `LTC/USD` | 120 |
+| `BCH/USD` | 120 |
+| `UNI/USD` | 120 |
+| `AAVE/USD` | 120 |
 
 ## Confidence-score distribution
 
 | Bucket | Count |
 |---|---|
 | `0.0-0.5` | 0 |
-| `0.5-0.65` | 36 |
+| `0.5-0.65` | 0 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
-| `null` | 1280 |
+| `null` | 1200 |
 
 ## Gate-decision distribution
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 1316 |
+| `UNKNOWN` | 1200 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
@@ -78,7 +76,7 @@
 
 | Field | Value |
 |---|---|
-| Last workflow run id | `50172691133` |
+| Last workflow run id | `50400537278` |
 | Last workflow run conclusion | `success` |
 | Last collector status | `SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA` |
 | Secrets status | `SECRETS_AVAILABLE` |
