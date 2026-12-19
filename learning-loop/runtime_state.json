@@ -31,6 +31,12 @@
       "last_status": "ok",
       "pings_today": 17
     },
+    "politician-monitor": {
+      "last_message": "emitted=0",
+      "last_seen_iso": "2026-12-19T04:20:15.920004+00:00",
+      "last_status": "ok",
+      "pings_today": 1
+    },
     "twitter-monitor": {
       "last_message": "",
       "last_seen_iso": "2026-12-19T04:16:14.675239+00:00",
