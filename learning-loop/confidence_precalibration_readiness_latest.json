@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T10:16:58.647021+00:00",
+  "as_of": "2026-12-21T12:13:34.476585+00:00",
   "completeness_summary": {
     "count": 0,
     "mean": null,
@@ -11,17 +11,17 @@
     "per_component": {
       "anomaly_penalty": {
         "max": 1.0,
-        "mean": 0.8592,
-        "min": 0.2,
-        "samples": 131,
-        "variance": 0.074223,
+        "mean": 0.8581,
+        "min": 0.4,
+        "samples": 93,
+        "variance": 0.065722,
         "varying": true
       },
       "data_quality": {
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -29,7 +29,7 @@
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -37,7 +37,7 @@
         "max": 1.0,
         "mean": 1.0,
         "min": 1.0,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -45,7 +45,7 @@
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -53,7 +53,7 @@
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -61,7 +61,7 @@
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -69,7 +69,7 @@
         "max": 0.7,
         "mean": 0.7,
         "min": 0.7,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
@@ -77,32 +77,32 @@
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
       "signal_strength": {
         "max": 0.8,
-        "mean": 0.6579,
-        "min": 0.432,
-        "samples": 131,
-        "variance": 0.013997,
+        "mean": 0.6088,
+        "min": 0.456,
+        "samples": 93,
+        "variance": 0.007619,
         "varying": true
       },
       "slippage_risk": {
         "max": 0.5,
         "mean": 0.5,
         "min": 0.5,
-        "samples": 131,
+        "samples": 93,
         "variance": 0.0,
         "varying": false
       },
       "system_health": {
-        "max": 0.7273,
-        "mean": 0.4587,
-        "min": 0.3636,
-        "samples": 131,
-        "variance": 0.004051,
+        "max": 0.5455,
+        "mean": 0.4477,
+        "min": 0.0909,
+        "samples": 93,
+        "variance": 0.004534,
         "varying": true
       }
     },
@@ -110,15 +110,15 @@
     "varying_components": 3
   },
   "decision_counts": {},
-  "generated_at_iso": "2026-12-19T10:16:58.971274+00:00",
-  "git_head": "d5ae1870eea45253d881dfd87a042a1e40eb5f94",
+  "generated_at_iso": "2026-12-21T12:13:34.854731+00:00",
+  "git_head": "15e0cefc2c7b9f5d5cbaf694e3c7f017bb6b4aa9",
   "params": {
     "min_positive_rows": 30,
     "min_varying_components": 4,
     "variance_epsilon": 1e-09
   },
-  "positive_rows": 131,
-  "rows_total": 18261,
+  "positive_rows": 93,
+  "rows_total": 18483,
   "safety": {
     "allow_broker_paper": false,
     "auto_adjusts_thresholds": false,
@@ -133,22 +133,22 @@
     "replay_counted_as_production": false
   },
   "score_summary": {
-    "count": 131,
+    "count": 93,
     "max": 0.5975,
-    "mean": 0.4833,
+    "mean": 0.4741,
     "median": 0.5483,
-    "min": 0.1011,
-    "p95": 0.5975
+    "min": 0.1952,
+    "p95": 0.59
   },
   "source_separation": {
     "fixture_only_rows": 0,
-    "near_miss_rows": 30823,
+    "near_miss_rows": 27770,
     "note": "Calibration is NEVER recommended without outcomes. Replay / near-miss / fixture rows NEVER count as production positives.",
     "outcomes_available": false,
-    "production_positive_rows": 131,
+    "production_positive_rows": 93,
     "replay_positive_rows": 0,
     "verdict_v327": "NOT_READY_NO_OUTCOMES",
-    "verdict_v327_reason": "131 production positive row(s) present BUT no outcomes attached yet. Calibration remains explicitly NOT recommended until outcomes are collected via the shadow-outcome cycle."
+    "verdict_v327_reason": "93 production positive row(s) present BUT no outcomes attached yet. Calibration remains explicitly NOT recommended until outcomes are collected via the shadow-outcome cycle."
   },
   "standing_markers": [
     "EDGE_GATE_ENABLED=false",
