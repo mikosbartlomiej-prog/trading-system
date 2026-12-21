@@ -39,9 +39,9 @@
     },
     "politician-monitor": {
       "last_message": "emitted=0",
-      "last_seen_iso": "2026-12-20T23:10:44.178254+00:00",
+      "last_seen_iso": "2026-12-21T02:17:48.753688+00:00",
       "last_status": "ok",
-      "pings_today": 2
+      "pings_today": 1
     },
     "reddit-monitor": {
       "last_message": "sent=0",
