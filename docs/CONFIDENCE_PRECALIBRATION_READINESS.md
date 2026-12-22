@@ -1,10 +1,10 @@
 # Confidence Pre-Calibration Readiness (v3.27.0)
 
-**Generated:** `2026-12-21T12:13:34.854731+00:00`
-**As of:** `2026-12-21T12:13:34.476585+00:00`
-**Git HEAD:** `15e0cefc2c7b9f5d5cbaf694e3c7f017bb6b4aa9`
+**Generated:** `2026-12-22T11:59:55.215373+00:00`
+**As of:** `2026-12-22T11:59:54.900707+00:00`
+**Git HEAD:** `61d946ac109ada568f9d568770db9398646b7f77`
 **Window:** last 7 days
-**Rows total:** `18483`
+**Rows total:** `18463`
 **Positive rows (non-null confidence_score):** `93`
 
 ## v3.27 Source separation
@@ -17,7 +17,7 @@
 |---|---|---|
 | PRODUCTION_POSITIVE_ROWS | `93` | yes |
 | REPLAY_POSITIVE_ROWS     | `0` | NO (review-only) |
-| NEAR_MISS_ROWS           | `27770` | NO (advisory) |
+| NEAR_MISS_ROWS           | `31844` | NO (advisory) |
 | FIXTURE_ONLY_ROWS        | `0` | NO (test artefacts) |
 | OUTCOMES_AVAILABLE       | `False` | gate for calibration |
 

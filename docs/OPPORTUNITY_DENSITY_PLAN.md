@@ -1,8 +1,8 @@
 # Opportunity Density Plan (v3.27.0)
 
-**Generated:** `2026-12-21T12:13:35.638071+00:00`
-**As of:** `2026-12-21T12:13:35.488510+00:00`
-**Git HEAD:** `15e0cefc2c7b9f5d5cbaf694e3c7f017bb6b4aa9`
+**Generated:** `2026-12-22T11:59:55.969958+00:00`
+**As of:** `2026-12-22T11:59:55.810952+00:00`
+**Git HEAD:** `61d946ac109ada568f9d568770db9398646b7f77`
 
 > Reporter NEVER recommends auto-lowering thresholds. NEVER recommends
 > enabling broker / paper / live. NEVER promises profit. NEVER counts
@@ -14,7 +14,7 @@
 | Strategy | Replay candidates | Near-miss rate | Signals fired | Recommendation | Realism |
 |---|---|---|---|---|---|
 | `crypto-oversold-bounce` | 0 | 0.1341 | 164 | `REPLAY_TEST_VARIANT` | `TOO_LOOSE` |
-| `crypto-momentum` | 0 | 0.1282 | 22 | `KEEP` | `REALISTIC` |
+| `crypto-momentum` | 0 | 0.1152 | 22 | `KEEP` | `REALISTIC` |
 | `momentum-long` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
 | `momentum-long-loose` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
 | `overbought-short` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
@@ -23,16 +23,16 @@
 
 | Symbol | Near-miss count | Top strategy |
 |---|---|---|
-| `UNI/USD` | 3386 | `crypto-momentum` |
-| `AAVE/USD` | 3166 | `crypto-momentum` |
-| `BCH/USD` | 2737 | `crypto-momentum` |
-| `DOT/USD` | 2737 | `crypto-momentum` |
-| `LINK/USD` | 2698 | `crypto-momentum` |
-| `ETH/USD` | 2667 | `crypto-momentum` |
-| `SOL/USD` | 2636 | `crypto-momentum` |
-| `LTC/USD` | 2603 | `crypto-momentum` |
-| `AVAX/USD` | 2383 | `crypto-momentum` |
-| `BTC/USD` | 2325 | `crypto-momentum` |
+| `UNI/USD` | 3833 | `crypto-momentum` |
+| `AAVE/USD` | 3649 | `crypto-momentum` |
+| `LINK/USD` | 3199 | `crypto-momentum` |
+| `DOT/USD` | 3131 | `crypto-momentum` |
+| `BCH/USD` | 3093 | `crypto-momentum` |
+| `ETH/USD` | 3067 | `crypto-momentum` |
+| `LTC/USD` | 3042 | `crypto-momentum` |
+| `SOL/USD` | 3020 | `crypto-momentum` |
+| `AVAX/USD` | 2714 | `crypto-momentum` |
+| `BTC/USD` | 2592 | `crypto-momentum` |
 
 ## C. Variants worth observing (top 5 from quarantine)
 
@@ -88,7 +88,7 @@
 
 - Production positive rows: `93`
 - Replay positive rows: `0`
-- Near-miss rows (7d): `27770`
+- Near-miss rows (7d): `31844`
 - Outcomes available: `False`
 - Verdict (v3.27): `NOT_READY_NO_OUTCOMES`
 
@@ -97,7 +97,7 @@
 | Strategy | Sample | ETA band | Evaluations | Signals fired |
 |---|---|---|---|---|
 | `crypto-oversold-bounce` | 164 | `30d_full_review` | 164 | 164 |
-| `crypto-momentum` | 18151 | `30d_full_review` | 18151 | 22 |
+| `crypto-momentum` | 18131 | `30d_full_review` | 18131 | 22 |
 | `momentum-long` | 0 | `7d_minimum` | 0 | 0 |
 | `momentum-long-loose` | 0 | `7d_minimum` | 0 | 0 |
 | `overbought-short` | 0 | `7d_minimum` | 0 | 0 |

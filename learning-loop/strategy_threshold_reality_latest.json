@@ -1,5 +1,5 @@
 {
-  "generated_at_iso": "2026-12-21T12:13:35.241087+00:00",
+  "generated_at_iso": "2026-12-22T11:59:55.574825+00:00",
   "hard_safety": {
     "auto_threshold_change": false,
     "broker_call_made": false,
@@ -10,7 +10,7 @@
     "min_eval_recommendation": 50,
     "near_miss_pct": 0.1
   },
-  "row_count": 18315,
+  "row_count": 18295,
   "strategies": [
     {
       "actual_signals_fired": 164,
@@ -37,30 +37,30 @@
     },
     {
       "actual_signals_fired": 22,
-      "evaluations": 18151,
+      "evaluations": 18131,
       "metrics": [
         {
-          "actual_hits": 4859,
-          "avg_distance_to_trigger": -8.962454,
+          "actual_hits": 6114,
+          "avg_distance_to_trigger": -6.846076,
           "direction": "above",
-          "hit_rate": 0.2677,
+          "hit_rate": 0.3372,
           "metric_name": "rsi",
-          "near_miss_rate": 0.1282,
-          "near_misses": 2327,
-          "sample_size": 18151,
+          "near_miss_rate": 0.1152,
+          "near_misses": 2088,
+          "sample_size": 18131,
           "strategy_id": "crypto-momentum",
           "threshold": 60.0,
           "threshold_realism": "REALISTIC"
         },
         {
-          "actual_hits": 3485,
-          "avg_distance_to_trigger": -2.946255,
+          "actual_hits": 4596,
+          "avg_distance_to_trigger": -2.879794,
           "direction": "between",
-          "hit_rate": 0.192,
+          "hit_rate": 0.2535,
           "metric_name": "move_24h_pct",
-          "near_miss_rate": 0.0188,
-          "near_misses": 342,
-          "sample_size": 18151,
+          "near_miss_rate": 0.0158,
+          "near_misses": 286,
+          "sample_size": 18131,
           "strategy_id": "crypto-momentum",
           "threshold": [
             3.0,
@@ -69,7 +69,7 @@
           "threshold_realism": "REALISTIC"
         }
       ],
-      "near_misses": 2669,
+      "near_misses": 2374,
       "recommendation": "KEEP",
       "strategy_id": "crypto-momentum",
       "threshold_realism": "REALISTIC"
