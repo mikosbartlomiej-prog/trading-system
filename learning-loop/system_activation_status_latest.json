@@ -22,7 +22,7 @@
     "WHOLE_SAFE_STACK_ON": true,
     "WHOLE_SOLUTION_SAFE_ON": true
   },
-  "generated_at_iso": "2026-12-22T12:40:59.954285+00:00",
+  "generated_at_iso": "2026-12-23T11:46:45.220022+00:00",
   "live_trading_unsupported": true,
   "llm_status": "unavailable",
   "master_blockers": [],
@@ -155,7 +155,7 @@
       "safety_notes": "fail-closed default UNKNOWN_BLOCK_FAIL_CLOSED"
     },
     {
-      "actual_state": "FRESH_AGE_S=16310567",
+      "actual_state": "FRESH_AGE_S=16393712",
       "blockers": [],
       "desired_state": "FRESH",
       "enabled": true,
