@@ -4,7 +4,7 @@
   "audit_exits": 0,
   "blocker": null,
   "detail": "audit and runtime agree (enters=0, exits=0, runtime_active=False)",
-  "evaluated_at_iso": "2026-12-23T11:46:41.715557+00:00",
+  "evaluated_at_iso": "2026-12-24T11:52:14.497351+00:00",
   "last_event_iso": null,
   "lookback_hours": 24,
   "runtime_active": false,
