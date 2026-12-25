@@ -3,7 +3,11 @@
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
+<<<<<<< Updated upstream
       "last_seen_iso": "2026-12-25T00:10:30.649295+00:00",
+=======
+      "last_seen_iso": "2026-12-25T00:11:19.928090+00:00",
+>>>>>>> Stashed changes
       "last_status": "ok",
       "pings_today": 3
     },
