@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-24T11:52:14.192887+00:00",
-  "generated_at_iso": "2026-12-24T11:52:14.301313+00:00",
-  "git_head": "f816ac630038256c6c88bbc9cf3d6bed65f3fbd2",
+  "as_of": "2026-12-25T11:45:52.402199+00:00",
+  "generated_at_iso": "2026-12-25T11:45:52.521901+00:00",
+  "git_head": "f27557978151199ceccd30879bb42086c2a34ec2",
   "inputs_available": {
     "confidence_precalibration_readiness": true,
     "monitor_emission_status": true,
     "near_miss_dir_present": true,
-    "near_miss_rows_7d": 25019,
+    "near_miss_rows_7d": 23884,
     "replay_discovery": true,
     "shadow_candidate_queue": true,
     "strategy_threshold_reality": true,
@@ -33,9 +33,9 @@
   "sections": {
     "A_strategies_closest_to_firing": [
       {
-        "actual_signals_fired": 208,
+        "actual_signals_fired": 212,
         "advisory_note": "operator-review only; auto-threshold changes refused",
-        "near_miss_rate": 0.1058,
+        "near_miss_rate": 0.1038,
         "recommendation": "REPLAY_TEST_VARIANT",
         "replay_candidates": 0,
         "strategy_id": "crypto-oversold-bounce",
@@ -44,7 +44,7 @@
       {
         "actual_signals_fired": 22,
         "advisory_note": "operator-review only; auto-threshold changes refused",
-        "near_miss_rate": 0.1003,
+        "near_miss_rate": 0.092,
         "recommendation": "KEEP",
         "replay_candidates": 0,
         "strategy_id": "crypto-momentum",
@@ -81,61 +81,61 @@
     "B_top_symbols_by_near_misses": [
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2985,
+        "near_miss_count": 2820,
         "symbol": "AAVE/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2897,
-        "symbol": "UNI/USD",
-        "top_strategy": "crypto-momentum"
-      },
-      {
-        "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2823,
+        "near_miss_count": 2812,
         "symbol": "LINK/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2658,
+        "near_miss_count": 2668,
+        "symbol": "UNI/USD",
+        "top_strategy": "crypto-momentum"
+      },
+      {
+        "advisory_note": "observational; never auto-promotes",
+        "near_miss_count": 2570,
         "symbol": "LTC/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2596,
+        "near_miss_count": 2414,
         "symbol": "DOT/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2472,
+        "near_miss_count": 2340,
         "symbol": "ETH/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2307,
+        "near_miss_count": 2280,
         "symbol": "BCH/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 2211,
+        "near_miss_count": 2070,
         "symbol": "SOL/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 1988,
+        "near_miss_count": 1904,
         "symbol": "AVAX/USD",
         "top_strategy": "crypto-momentum"
       },
       {
         "advisory_note": "observational; never auto-promotes",
-        "near_miss_count": 1650,
+        "near_miss_count": 1574,
         "symbol": "BTC/USD",
         "top_strategy": "crypto-momentum"
       }
@@ -220,10 +220,10 @@
     "F_thresholds_for_operator_review": [
       {
         "advisory_note": "operator-review only; reporter NEVER auto-lowers any threshold",
-        "hit_rate": 0.8942,
+        "hit_rate": 0.8962,
         "metric_name": "rsi",
-        "near_miss_rate": 0.1058,
-        "sample_size": 208,
+        "near_miss_rate": 0.1038,
+        "sample_size": 212,
         "strategy_id": "crypto-oversold-bounce",
         "threshold": 30.0,
         "threshold_realism": "TOO_LOOSE"
@@ -231,28 +231,28 @@
     ],
     "G_data_collection_plan": {
       "global": {
-        "near_miss_rows": 25019,
+        "near_miss_rows": 23884,
         "outcomes_available": false,
-        "production_positive_rows": 115,
+        "production_positive_rows": 117,
         "replay_positive_rows": 0,
         "verdict_v327": "NOT_READY_NO_OUTCOMES"
       },
       "note": "Estimates only \u2014 calibration is NEVER recommended without real outcomes. Replay/near-miss never count as paper edge.",
       "per_strategy_eta": [
         {
-          "actual_signals_fired": 208,
+          "actual_signals_fired": 212,
           "advisory_note": "estimate based on current evaluation rate; NEVER auto-acts",
-          "current_sample": 208,
+          "current_sample": 212,
           "eta_band": "30d_full_review",
-          "evaluations": 208,
+          "evaluations": 212,
           "strategy_id": "crypto-oversold-bounce"
         },
         {
           "actual_signals_fired": 22,
           "advisory_note": "estimate based on current evaluation rate; NEVER auto-acts",
-          "current_sample": 18063,
+          "current_sample": 18074,
           "eta_band": "30d_full_review",
-          "evaluations": 18063,
+          "evaluations": 18074,
           "strategy_id": "crypto-momentum"
         },
         {
