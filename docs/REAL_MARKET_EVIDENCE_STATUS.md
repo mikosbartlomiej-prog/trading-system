@@ -1,15 +1,15 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-25T11:45:09.995753+00:00`
-**As of:** `2026-12-25T11:45:09.916954+00:00`
-**Git HEAD:** `f27557978151199ceccd30879bb42086c2a34ec2`
+**Generated:** `2026-12-26T11:13:26.512441+00:00`
+**As of:** `2026-12-26T11:13:26.463489+00:00`
+**Git HEAD:** `95fc7caa21589f6fc989ab7085036acf7d553ce5`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `1400` |
+| Total ledger rows today | `1357` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
 | Observation records today (DO NOT count toward unlock) | `0` |
 
@@ -17,45 +17,45 @@
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 1400 |
+| `crypto-monitor` | 1357 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-breakdown` | 57 |
-| `crypto-momentum` | 1343 |
+| `crypto-momentum` | 1303 |
+| `crypto-oversold-bounce` | 54 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `BTC/USD` | 140 |
-| `ETH/USD` | 140 |
-| `SOL/USD` | 140 |
-| `AVAX/USD` | 140 |
-| `LINK/USD` | 140 |
-| `DOT/USD` | 140 |
-| `LTC/USD` | 140 |
-| `BCH/USD` | 140 |
-| `UNI/USD` | 140 |
-| `AAVE/USD` | 140 |
+| `SOL/USD` | 145 |
+| `UNI/USD` | 145 |
+| `ETH/USD` | 136 |
+| `BTC/USD` | 133 |
+| `AVAX/USD` | 133 |
+| `LINK/USD` | 133 |
+| `DOT/USD` | 133 |
+| `LTC/USD` | 133 |
+| `BCH/USD` | 133 |
+| `AAVE/USD` | 133 |
 
 ## Confidence-score distribution
 
 | Bucket | Count |
 |---|---|
-| `0.0-0.5` | 0 |
-| `0.5-0.65` | 0 |
+| `0.0-0.5` | 3 |
+| `0.5-0.65` | 24 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
-| `null` | 1400 |
+| `null` | 1330 |
 
 ## Gate-decision distribution
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 1400 |
+| `UNKNOWN` | 1357 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
@@ -77,7 +77,7 @@
 
 | Field | Value |
 |---|---|
-| Last workflow run id | `51654321708` |
+| Last workflow run id | `51864532448` |
 | Last workflow run conclusion | `success` |
 | Last collector status | `SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA` |
 | Secrets status | `SECRETS_AVAILABLE` |
