@@ -1,7 +1,7 @@
 # Universe opportunity review (v3.26.0)
 
-**Generated:** `2026-12-26T11:14:00.127561+00:00`
-**As of:** `2026-12-26T11:14:00.002097+00:00`
+**Generated:** `2026-12-27T11:23:59.560270+00:00`
+**As of:** `2026-12-27T11:23:59.326378+00:00`
 **Window:** last 7 days
 **Universe size:** 13
 
@@ -27,11 +27,11 @@
 | `NOW` | us_equity | **REMOVE_LOW_QUALITY** | 0 | 0 | 0 | 0 | n/a | n/a | 0 ledger rows, 0 near-misses, 0 data failures; candidate for removal review |
 | `PANW` | us_equity | **REMOVE_LOW_QUALITY** | 0 | 0 | 0 | 0 | n/a | n/a | 0 ledger rows, 0 near-misses, 0 data failures; candidate for removal review |
 | `ORCL` | us_equity | **REMOVE_LOW_QUALITY** | 0 | 0 | 0 | 0 | n/a | n/a | 0 ledger rows, 0 near-misses, 0 data failures; candidate for removal review |
-| `BTC/USD` | crypto | **KEEP** | 1875 | 1875 | 1516 | 0 | n/a | n/a | rows=1875, near_misses=1516, candidates=1875 |
-| `ETH/USD` | crypto | **KEEP** | 1831 | 1831 | 2145 | 0 | n/a | n/a | rows=1831, near_misses=2145, candidates=1831 |
-| `SOL/USD` | crypto | **KEEP** | 1852 | 1852 | 1985 | 0 | n/a | n/a | rows=1852, near_misses=1985, candidates=1852 |
-| `LTC/USD` | crypto | **KEEP** | 1839 | 1839 | 2491 | 0 | n/a | n/a | rows=1839, near_misses=2491, candidates=1839 |
-| `AVAX/USD` | crypto | **KEEP** | 1840 | 1840 | 1756 | 0 | n/a | n/a | rows=1840, near_misses=1756, candidates=1840 |
+| `BTC/USD` | crypto | **KEEP** | 1879 | 1879 | 1781 | 0 | n/a | n/a | rows=1879, near_misses=1781, candidates=1879 |
+| `ETH/USD` | crypto | **KEEP** | 1844 | 1844 | 2387 | 0 | n/a | n/a | rows=1844, near_misses=2387, candidates=1844 |
+| `SOL/USD` | crypto | **KEEP** | 1856 | 1856 | 2341 | 0 | n/a | n/a | rows=1856, near_misses=2341, candidates=1856 |
+| `LTC/USD` | crypto | **KEEP** | 1843 | 1843 | 2993 | 0 | n/a | n/a | rows=1843, near_misses=2993, candidates=1843 |
+| `AVAX/USD` | crypto | **KEEP** | 1844 | 1844 | 2012 | 0 | n/a | n/a | rows=1844, near_misses=2012, candidates=1844 |
 
 ## Safety contract
 
