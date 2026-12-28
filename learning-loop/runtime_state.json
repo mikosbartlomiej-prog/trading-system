@@ -43,6 +43,12 @@
       "last_status": "ok",
       "pings_today": 4
     },
+    "price-monitor": {
+      "last_message": "",
+      "last_seen_iso": "2026-12-28T13:01:39.402177+00:00",
+      "last_status": "ok",
+      "pings_today": 1
+    },
     "twitter-monitor": {
       "last_message": "",
       "last_seen_iso": "2026-12-28T12:56:58.163527+00:00",
