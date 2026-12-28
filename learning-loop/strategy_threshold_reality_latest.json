@@ -1,5 +1,5 @@
 {
-  "generated_at_iso": "2026-12-27T11:23:54.746034+00:00",
+  "generated_at_iso": "2026-12-28T13:36:33.271352+00:00",
   "hard_safety": {
     "auto_threshold_change": false,
     "broker_call_made": false,
@@ -10,57 +10,57 @@
     "min_eval_recommendation": 50,
     "near_miss_pct": 0.1
   },
-  "row_count": 18330,
+  "row_count": 18536,
   "strategies": [
     {
-      "actual_signals_fired": 332,
-      "evaluations": 332,
+      "actual_signals_fired": 264,
+      "evaluations": 264,
       "metrics": [
         {
-          "actual_hits": 310,
-          "avg_distance_to_trigger": -5.448193,
+          "actual_hits": 264,
+          "avg_distance_to_trigger": -6.790909,
           "direction": "below",
-          "hit_rate": 0.9337,
+          "hit_rate": 1.0,
           "metric_name": "rsi",
-          "near_miss_rate": 0.0663,
-          "near_misses": 22,
-          "sample_size": 332,
+          "near_miss_rate": 0.0,
+          "near_misses": 0,
+          "sample_size": 264,
           "strategy_id": "crypto-oversold-bounce",
           "threshold": 30.0,
           "threshold_realism": "TOO_LOOSE"
         }
       ],
-      "near_misses": 22,
+      "near_misses": 0,
       "recommendation": "REPLAY_TEST_VARIANT",
       "strategy_id": "crypto-oversold-bounce",
       "threshold_realism": "TOO_LOOSE"
     },
     {
       "actual_signals_fired": 0,
-      "evaluations": 17998,
+      "evaluations": 18272,
       "metrics": [
         {
-          "actual_hits": 5311,
-          "avg_distance_to_trigger": -9.551511,
+          "actual_hits": 5527,
+          "avg_distance_to_trigger": -8.115313,
           "direction": "above",
-          "hit_rate": 0.2951,
+          "hit_rate": 0.3025,
           "metric_name": "rsi",
-          "near_miss_rate": 0.1176,
-          "near_misses": 2116,
-          "sample_size": 17998,
+          "near_miss_rate": 0.1347,
+          "near_misses": 2461,
+          "sample_size": 18272,
           "strategy_id": "crypto-momentum",
           "threshold": 60.0,
           "threshold_realism": "REALISTIC"
         },
         {
-          "actual_hits": 3581,
-          "avg_distance_to_trigger": -2.986862,
+          "actual_hits": 4133,
+          "avg_distance_to_trigger": -2.73847,
           "direction": "between",
-          "hit_rate": 0.199,
+          "hit_rate": 0.2262,
           "metric_name": "move_24h_pct",
-          "near_miss_rate": 0.0214,
-          "near_misses": 386,
-          "sample_size": 17998,
+          "near_miss_rate": 0.0256,
+          "near_misses": 467,
+          "sample_size": 18272,
           "strategy_id": "crypto-momentum",
           "threshold": [
             3.0,
@@ -69,7 +69,7 @@
           "threshold_realism": "REALISTIC"
         }
       ],
-      "near_misses": 2502,
+      "near_misses": 2928,
       "recommendation": "SHADOW_VARIANT_REVIEW",
       "strategy_id": "crypto-momentum",
       "threshold_realism": "REALISTIC"

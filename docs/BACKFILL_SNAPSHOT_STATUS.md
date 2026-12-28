@@ -1,7 +1,7 @@
 # Backfill snapshot status (v3.27.0)
 
-**Generated:** `2026-12-27T11:23:23.344450+00:00`
-**Git HEAD:** `1321eef531936c422991c494eeb8923605d2f7bf`
+**Generated:** `2026-12-28T13:36:12.539782+00:00`
+**Git HEAD:** `0aa4d064e2430f67c62193630f243a176a1f69fe`
 **Snapshot dir:** `learning-loop/backfill_snapshots`
 
 ## Status: `LEDGER_DERIVED_PARTIAL`
