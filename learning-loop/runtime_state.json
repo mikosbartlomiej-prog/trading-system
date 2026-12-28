@@ -1,11 +1,11 @@
 {
-  "_last_writer": "intraday-monitor",
+  "_last_writer": "heartbeat",
   "heartbeat": {
     "crypto-monitor": {
       "last_message": "scanned 11 coins",
-      "last_seen_iso": "2026-12-28T01:51:43.618430+00:00",
+      "last_seen_iso": "2026-12-28T01:56:36.307561+00:00",
       "last_status": "ok",
-      "pings_today": 8
+      "pings_today": 9
     },
     "defense-monitor": {
       "last_message": "",
