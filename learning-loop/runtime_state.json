@@ -25,6 +25,12 @@
       "last_status": "ok",
       "pings_today": 13
     },
+    "geo-monitor": {
+      "last_message": "",
+      "last_seen_iso": "2026-12-28T02:16:58.725726+00:00",
+      "last_status": "ok",
+      "pings_today": 1
+    },
     "options-exit-monitor": {
       "last_message": "",
       "last_seen_iso": "2026-12-28T02:16:37.671864+00:00",
