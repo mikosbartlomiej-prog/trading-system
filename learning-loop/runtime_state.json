@@ -1,57 +1,11 @@
 {
   "_last_writer": "heartbeat",
   "heartbeat": {
-    "crypto-monitor": {
-      "last_message": "scanned 11 coins",
-<<<<<<< Updated upstream
-      "last_seen_iso": "2026-12-29T04:20:42.506398+00:00",
-      "last_status": "ok",
-      "pings_today": 7
-    },
-    "defense-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-29T04:20:48.771695+00:00",
-      "last_status": "ok",
-      "pings_today": 5
-    },
-    "doj-monitor": {
-      "last_message": "emitted=0",
-      "last_seen_iso": "2026-12-29T04:05:48.676982+00:00",
-=======
-      "last_seen_iso": "2026-12-29T04:23:54.276371+00:00",
->>>>>>> Stashed changes
-      "last_status": "ok",
-      "pings_today": 2
-    },
     "exit-monitor": {
       "last_message": "",
-      "last_seen_iso": "2026-12-29T04:20:41.856740+00:00",
-      "last_status": "ok",
-      "pings_today": 8
-    },
-    "geo-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-29T04:00:44.217749+00:00",
+      "last_seen_iso": "2026-12-29T04:25:41.167147+00:00",
       "last_status": "ok",
       "pings_today": 1
-    },
-    "options-exit-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-29T04:20:45.058295+00:00",
-      "last_status": "ok",
-      "pings_today": 6
-    },
-    "reddit-monitor": {
-      "last_message": "sent=0",
-      "last_seen_iso": "2026-12-29T04:07:50.117246+00:00",
-      "last_status": "ok",
-      "pings_today": 1
-    },
-    "twitter-monitor": {
-      "last_message": "",
-      "last_seen_iso": "2026-12-29T04:21:11.112392+00:00",
-      "last_status": "ok",
-      "pings_today": 5
     }
   },
   "intraday_governor": {
@@ -67,15 +21,15 @@
     "intraday_peak_equity": 90504.88,
     "intraday_peak_pnl": 0.0,
     "intraday_peak_pnl_pct": 0.0,
-    "last_action": "noop",
-    "last_update_at": "2026-12-29T04:20:41.853418+00:00",
+    "last_action": "transition_NEW_DAY_to_FLAT",
+    "last_update_at": "2026-12-29T04:25:41.162219+00:00",
     "max_gross_target": 1.5,
     "options_first_reduction": false,
-    "peak_at": "2026-12-29T03:40:39.343013+00:00",
+    "peak_at": "2026-12-29T04:25:41.162219+00:00",
     "pnl_state": "FLAT",
     "profit_floor_usd": 0.0,
     "session_start_equity": 90504.88,
-    "state_entered_at": "2026-12-29T03:40:39.343013+00:00",
+    "state_entered_at": "2026-12-29T04:25:41.162219+00:00",
     "top_giveback_symbols": []
   }
 }
