@@ -13,6 +13,12 @@
       "last_status": "ok",
       "pings_today": 5
     },
+    "defense-monitor": {
+      "last_message": "",
+      "last_seen_iso": "2026-12-29T05:13:59.434859+00:00",
+      "last_status": "ok",
+      "pings_today": 1
+    },
     "exit-monitor": {
       "last_message": "",
       "last_seen_iso": "2026-12-29T05:10:47.497114+00:00",
