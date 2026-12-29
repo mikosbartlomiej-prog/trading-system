@@ -18,6 +18,12 @@
       "last_seen_iso": "2026-12-29T04:30:51.982359+00:00",
       "last_status": "ok",
       "pings_today": 1
+    },
+    "options-exit-monitor": {
+      "last_message": "",
+      "last_seen_iso": "2026-12-29T04:35:56.072584+00:00",
+      "last_status": "ok",
+      "pings_today": 1
     }
   },
   "intraday_governor": {
