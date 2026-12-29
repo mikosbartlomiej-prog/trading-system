@@ -1,39 +1,39 @@
 {
   "actionable_next_fix": [
     {
-      "hint": "18560 OBSERVE_ONLY_SKIP rows present. Verify v3.24 confidence emitter promotes top-level fields (or extend readers to consume raw_signal.* sentinels).",
+      "hint": "18460 OBSERVE_ONLY_SKIP rows present. Verify v3.24 confidence emitter promotes top-level fields (or extend readers to consume raw_signal.* sentinels).",
       "priority": "P2"
     }
   ],
-  "as_of": "2026-12-28T13:36:02.273906+00:00",
+  "as_of": "2026-12-29T12:57:37.225673+00:00",
   "dominant_explanation": [
     {
-      "explanation": "48/18692 rows blocked at the confidence gate (BLOCK)",
+      "explanation": "94/18650 rows blocked at the confidence gate (BLOCK)",
       "factor": "confidence_decision=BLOCK",
-      "share_pct": 0.3
+      "share_pct": 0.5
     }
   ],
-  "generated_at_iso": "2026-12-28T13:36:02.450184+00:00",
-  "git_head": "0aa4d064e2430f67c62193630f243a176a1f69fe",
+  "generated_at_iso": "2026-12-29T12:57:37.460762+00:00",
+  "git_head": "87db0850d020a8bae7b8630c4e1e61711402dd38",
   "rows_by_confidence_decision": {
-    "ALERT_ONLY": 84,
-    "BLOCK": 48,
-    "OBSERVE_ONLY_SKIP": 18560
+    "ALERT_ONLY": 96,
+    "BLOCK": 94,
+    "OBSERVE_ONLY_SKIP": 18460
   },
   "rows_by_data_failure_token": {},
   "rows_by_gate_blocker": {
-    "NO_BLOCKER": 18692
+    "NO_BLOCKER": 18650
   },
   "rows_by_monitor": {
-    "crypto-monitor": 18692
+    "crypto-monitor": 18650
   },
   "rows_by_risk_decision": {
-    "UNKNOWN": 18692
+    "UNKNOWN": 18650
   },
   "rows_by_strategy": {
-    "crypto-breakdown": 156,
-    "crypto-momentum": 18272,
-    "crypto-oversold-bounce": 264
+    "crypto-breakdown": 216,
+    "crypto-momentum": 18054,
+    "crypto-oversold-bounce": 380
   },
   "safety": {
     "allow_broker_paper": false,
@@ -42,7 +42,7 @@
     "modifies_state_json": false
   },
   "shadow_eligibility_distribution": {
-    "risk_blocked": 18692
+    "risk_blocked": 18650
   },
   "shadow_eligible_count": 0,
   "standing_markers": [
@@ -56,29 +56,29 @@
   ],
   "top_blocker_per_monitor": {
     "crypto-monitor": {
-      "count": 18692,
+      "count": 18650,
       "share_pct": 100.0,
       "top_blocker": "NO_BLOCKER"
     }
   },
   "top_blocker_per_strategy": {
     "crypto-breakdown": {
-      "count": 156,
+      "count": 216,
       "share_pct": 100.0,
       "top_blocker": "NO_BLOCKER"
     },
     "crypto-momentum": {
-      "count": 18272,
+      "count": 18054,
       "share_pct": 100.0,
       "top_blocker": "NO_BLOCKER"
     },
     "crypto-oversold-bounce": {
-      "count": 264,
+      "count": 380,
       "share_pct": 100.0,
       "top_blocker": "NO_BLOCKER"
     }
   },
-  "total_rows": 18692,
+  "total_rows": 18650,
   "version": "v3.24.0",
   "window_days": 7
 }

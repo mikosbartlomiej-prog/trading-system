@@ -1,8 +1,8 @@
 # Opportunity Density Plan (v3.27.0)
 
-**Generated:** `2026-12-28T13:36:33.531800+00:00`
-**As of:** `2026-12-28T13:36:33.443393+00:00`
-**Git HEAD:** `0aa4d064e2430f67c62193630f243a176a1f69fe`
+**Generated:** `2026-12-29T12:58:15.867770+00:00`
+**As of:** `2026-12-29T12:58:15.753972+00:00`
+**Git HEAD:** `87db0850d020a8bae7b8630c4e1e61711402dd38`
 
 > Reporter NEVER recommends auto-lowering thresholds. NEVER recommends
 > enabling broker / paper / live. NEVER promises profit. NEVER counts
@@ -13,8 +13,8 @@
 
 | Strategy | Replay candidates | Near-miss rate | Signals fired | Recommendation | Realism |
 |---|---|---|---|---|---|
-| `crypto-momentum` | 0 | 0.1347 | 0 | `SHADOW_VARIANT_REVIEW` | `REALISTIC` |
-| `crypto-oversold-bounce` | 0 | 0.0 | 264 | `REPLAY_TEST_VARIANT` | `TOO_LOOSE` |
+| `crypto-momentum` | 0 | 0.1245 | 0 | `SHADOW_VARIANT_REVIEW` | `REALISTIC` |
+| `crypto-oversold-bounce` | 0 | 0.0 | 380 | `REPLAY_TEST_VARIANT` | `TOO_LOOSE` |
 | `momentum-long` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
 | `momentum-long-loose` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
 | `overbought-short` | 0 | 0.0 | 0 | `OBSERVE_MORE` | `INSUFFICIENT_DATA` |
@@ -23,16 +23,16 @@
 
 | Symbol | Near-miss count | Top strategy |
 |---|---|---|
-| `LTC/USD` | 3190 | `crypto-momentum` |
-| `BCH/USD` | 3080 | `crypto-momentum` |
-| `LINK/USD` | 3072 | `crypto-momentum` |
-| `AAVE/USD` | 2994 | `crypto-momentum` |
-| `UNI/USD` | 2909 | `crypto-momentum` |
-| `SOL/USD` | 2421 | `crypto-momentum` |
-| `DOT/USD` | 2226 | `crypto-momentum` |
-| `ETH/USD` | 2205 | `crypto-momentum` |
-| `AVAX/USD` | 1932 | `crypto-momentum` |
-| `BTC/USD` | 1792 | `crypto-momentum` |
+| `LTC/USD` | 3364 | `crypto-momentum` |
+| `BCH/USD` | 3355 | `crypto-momentum` |
+| `LINK/USD` | 3055 | `crypto-momentum` |
+| `AAVE/USD` | 2900 | `crypto-momentum` |
+| `UNI/USD` | 2818 | `crypto-momentum` |
+| `SOL/USD` | 2503 | `crypto-momentum` |
+| `ETH/USD` | 2140 | `crypto-momentum` |
+| `DOT/USD` | 2006 | `crypto-momentum` |
+| `AVAX/USD` | 1883 | `crypto-momentum` |
+| `BTC/USD` | 1832 | `crypto-momentum` |
 
 ## C. Variants worth observing (top 5 from quarantine)
 
@@ -77,7 +77,7 @@
 
 | Strategy | Metric | Threshold | Realism | Hit rate | Near-miss rate | Sample |
 |---|---|---|---|---|---|---|
-| `crypto-oversold-bounce` | `rsi` | 30.0 | `TOO_LOOSE` | 1.0 | 0.0 | 264 |
+| `crypto-oversold-bounce` | `rsi` | 30.0 | `TOO_LOOSE` | 1.0 | 0.0 | 380 |
 
 > This reporter NEVER auto-lowers any threshold — it surfaces the
 > three most-blocked thresholds and asks the operator to review them.
@@ -86,9 +86,9 @@
 
 **Global snapshot:**
 
-- Production positive rows: `132`
+- Production positive rows: `190`
 - Replay positive rows: `0`
-- Near-miss rows (7d): `26325`
+- Near-miss rows (7d): `26360`
 - Outcomes available: `False`
 - Verdict (v3.27): `NOT_READY_NO_OUTCOMES`
 
@@ -96,8 +96,8 @@
 
 | Strategy | Sample | ETA band | Evaluations | Signals fired |
 |---|---|---|---|---|
-| `crypto-oversold-bounce` | 264 | `30d_full_review` | 264 | 264 |
-| `crypto-momentum` | 18272 | `30d_full_review` | 18272 | 0 |
+| `crypto-oversold-bounce` | 380 | `30d_full_review` | 380 | 380 |
+| `crypto-momentum` | 18054 | `30d_full_review` | 18054 | 0 |
 | `momentum-long` | 0 | `7d_minimum` | 0 | 0 |
 | `momentum-long-loose` | 0 | `7d_minimum` | 0 | 0 |
 | `overbought-short` | 0 | `7d_minimum` | 0 | 0 |
