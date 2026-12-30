@@ -1,71 +1,71 @@
 # Gate Distribution Status (v3.24.0)
 
-**Generated:** `2026-12-29T12:57:37.460762+00:00`
-**As of:** `2026-12-29T12:57:37.225673+00:00`
-**Git HEAD:** `87db0850d020a8bae7b8630c4e1e61711402dd38`
+**Generated:** `2026-12-30T12:09:46.618425+00:00`
+**As of:** `2026-12-30T12:09:46.383383+00:00`
+**Git HEAD:** `6ddd260ac6181779cf51fd592afe764e84cadebe`
 **Window:** last 7 days
-**Total ledger rows:** `18650`
+**Total ledger rows:** `18603`
 **Shadow-eligible rows:** `0`
 
 ## Why `shadow_eligible_count = 0`
 
 | Factor | Share % | Explanation |
 |---|---|---|
-| `confidence_decision=BLOCK` | 0.5% | 94/18650 rows blocked at the confidence gate (BLOCK) |
+| `confidence_decision=BLOCK` | 0.6% | 119/18603 rows blocked at the confidence gate (BLOCK) |
 
 ## Top 3 blockers overall
 
 | Blocker | Count |
 |---|---|
-| `NO_BLOCKER` | 18650 |
+| `NO_BLOCKER` | 18603 |
 
 ## Top blocker per monitor
 
 | Monitor | Top blocker | Count | Share |
 |---|---|---|---|
-| `crypto-monitor` | `NO_BLOCKER` | 18650 | 100.0% |
+| `crypto-monitor` | `NO_BLOCKER` | 18603 | 100.0% |
 
 ## Top blocker per strategy
 
 | Strategy | Top blocker | Count | Share |
 |---|---|---|---|
-| `crypto-momentum` | `NO_BLOCKER` | 18054 | 100.0% |
-| `crypto-oversold-bounce` | `NO_BLOCKER` | 380 | 100.0% |
-| `crypto-breakdown` | `NO_BLOCKER` | 216 | 100.0% |
+| `crypto-momentum` | `NO_BLOCKER` | 17993 | 100.0% |
+| `crypto-oversold-bounce` | `NO_BLOCKER` | 406 | 100.0% |
+| `crypto-breakdown` | `NO_BLOCKER` | 204 | 100.0% |
 
 ## Rows by monitor
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 18650 |
+| `crypto-monitor` | 18603 |
 
 ## Rows by strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-momentum` | 18054 |
-| `crypto-oversold-bounce` | 380 |
-| `crypto-breakdown` | 216 |
+| `crypto-momentum` | 17993 |
+| `crypto-oversold-bounce` | 406 |
+| `crypto-breakdown` | 204 |
 
 ## Rows by risk_decision
 
 | Risk decision | Count |
 |---|---|
-| `UNKNOWN` | 18650 |
+| `UNKNOWN` | 18603 |
 
 ## Rows by confidence_decision
 
 | Confidence decision | Count |
 |---|---|
-| `OBSERVE_ONLY_SKIP` | 18460 |
-| `ALERT_ONLY` | 96 |
-| `BLOCK` | 94 |
+| `OBSERVE_ONLY_SKIP` | 18400 |
+| `BLOCK` | 119 |
+| `ALERT_ONLY` | 84 |
 
 ## Rows by gate blocker
 
 | Gate blocker | Count |
 |---|---|
-| `NO_BLOCKER` | 18650 |
+| `NO_BLOCKER` | 18603 |
 
 ## Rows by data-failure token
 
@@ -77,13 +77,13 @@
 
 | Bucket | Count |
 |---|---|
-| `risk_blocked` | 18650 |
+| `risk_blocked` | 18603 |
 
 ## Actionable next-fix advice
 
 | Priority | Hint |
 |---|---|
-| `P2` | 18460 OBSERVE_ONLY_SKIP rows present. Verify v3.24 confidence emitter promotes top-level fields (or extend readers to consume raw_signal.* sentinels). |
+| `P2` | 18400 OBSERVE_ONLY_SKIP rows present. Verify v3.24 confidence emitter promotes top-level fields (or extend readers to consume raw_signal.* sentinels). |
 
 ## Standing markers
 
