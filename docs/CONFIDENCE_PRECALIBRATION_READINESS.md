@@ -1,23 +1,23 @@
 # Confidence Pre-Calibration Readiness (v3.27.0)
 
-**Generated:** `2026-12-30T12:10:27.995714+00:00`
-**As of:** `2026-12-30T12:10:27.690589+00:00`
-**Git HEAD:** `6ddd260ac6181779cf51fd592afe764e84cadebe`
+**Generated:** `2026-12-31T12:39:42.987877+00:00`
+**As of:** `2026-12-31T12:39:42.636850+00:00`
+**Git HEAD:** `2e4716196e30c020a1d2af16a8dd9997110503cc`
 **Window:** last 7 days
-**Rows total:** `18603`
-**Positive rows (non-null confidence_score):** `203`
+**Rows total:** `18707`
+**Positive rows (non-null confidence_score):** `287`
 
 ## v3.27 Source separation
 
 **Verdict (v3.27):** `NOT_READY_NO_OUTCOMES`
 
-203 production positive row(s) present BUT no outcomes attached yet. Calibration remains explicitly NOT recommended until outcomes are collected via the shadow-outcome cycle.
+287 production positive row(s) present BUT no outcomes attached yet. Calibration remains explicitly NOT recommended until outcomes are collected via the shadow-outcome cycle.
 
 | Source | Count | Counts as production? |
 |---|---|---|
-| PRODUCTION_POSITIVE_ROWS | `203` | yes |
+| PRODUCTION_POSITIVE_ROWS | `287` | yes |
 | REPLAY_POSITIVE_ROWS     | `0` | NO (review-only) |
-| NEAR_MISS_ROWS           | `27059` | NO (advisory) |
+| NEAR_MISS_ROWS           | `28113` | NO (advisory) |
 | FIXTURE_ONLY_ROWS        | `0` | NO (test artefacts) |
 | OUTCOMES_AVAILABLE       | `False` | gate for calibration |
 
@@ -36,12 +36,12 @@
 
 | Stat | Value |
 |---|---|
-| `count` | 203 |
+| `count` | 287 |
 | `min` | 0.1081 |
-| `median` | 0.2193 |
-| `p95` | 0.6241 |
-| `max` | 0.6392 |
-| `mean` | 0.3175 |
+| `median` | 0.1195 |
+| `p95` | 0.6316 |
+| `max` | 0.6468 |
+| `mean` | 0.2666 |
 
 ## Builder completeness
 
@@ -60,18 +60,18 @@ Default-only components: `9`
 
 | Component | Samples | Min | Max | Mean | Variance | Varying |
 |---|---|---|---|---|---|---|
-| `anomaly_penalty` | 203 | 0.2 | 1.0 | 0.5547 | 0.144471 | yes |
-| `data_quality` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `edge_evidence` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `event_risk_penalty` | 203 | 1.0 | 1.0 | 1.0 | 0.0 | no |
-| `liquidity_quality` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `paper_sample_size_score` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `recent_strategy_health` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `regime_alignment` | 203 | 0.7 | 0.7 | 0.7 | 0.0 | no |
-| `risk_state` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `signal_strength` | 203 | 0.6 | 1.0 | 0.6828 | 0.014503 | yes |
-| `slippage_risk` | 203 | 0.5 | 0.5 | 0.5 | 0.0 | no |
-| `system_health` | 203 | 0.3636 | 0.7273 | 0.498 | 0.006491 | yes |
+| `anomaly_penalty` | 287 | 0.2 | 1.0 | 0.4606 | 0.133305 | yes |
+| `data_quality` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `edge_evidence` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `event_risk_penalty` | 287 | 1.0 | 1.0 | 1.0 | 0.0 | no |
+| `liquidity_quality` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `paper_sample_size_score` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `recent_strategy_health` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `regime_alignment` | 287 | 0.7 | 0.7 | 0.7 | 0.0 | no |
+| `risk_state` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `signal_strength` | 287 | 0.6 | 1.0 | 0.7059 | 0.016713 | yes |
+| `slippage_risk` | 287 | 0.5 | 0.5 | 0.5 | 0.0 | no |
+| `system_health` | 287 | 0.3636 | 0.7273 | 0.4967 | 0.004894 | yes |
 
 ## Confidence decision counts
 
