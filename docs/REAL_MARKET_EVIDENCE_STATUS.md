@@ -1,15 +1,15 @@
 # Real-Market Evidence Status (v3.23.0)
 
-**Generated:** `2026-12-31T12:38:57.543327+00:00`
-**As of:** `2026-12-31T12:38:57.458582+00:00`
-**Git HEAD:** `2e4716196e30c020a1d2af16a8dd9997110503cc`
+**Generated:** `2027-01-01T13:05:46.565904+00:00`
+**As of:** `2027-01-01T13:05:46.496478+00:00`
+**Git HEAD:** `7b5da4f9a6d20fa990d5e9fede6d5f71df1ba384`
 **Current blocker:** **`NO_REAL_MARKET_DATA`**
 
 ## Opportunities today
 
 | Metric | Value |
 |---|---|
-| Total ledger rows today | `1654` |
+| Total ledger rows today | `1530` |
 | Shadow-eligible today (risk_decision in (APPROVE,DETECTED) & confidence >= 0.50) | `0` |
 | Observation records today (DO NOT count toward unlock) | `0` |
 
@@ -17,46 +17,44 @@
 
 | Monitor | Count |
 |---|---|
-| `crypto-monitor` | 1654 |
+| `crypto-monitor` | 1530 |
 
 ## By strategy
 
 | Strategy | Count |
 |---|---|
-| `crypto-breakdown` | 72 |
-| `crypto-momentum` | 1294 |
-| `crypto-oversold-bounce` | 288 |
+| `crypto-momentum` | 1530 |
 
 ## By symbol (top 10)
 
 | Symbol | Count |
 |---|---|
-| `DOT/USD` | 199 |
-| `ETH/USD` | 183 |
-| `AVAX/USD` | 171 |
-| `LINK/USD` | 171 |
-| `BTC/USD` | 163 |
-| `LTC/USD` | 163 |
-| `SOL/USD` | 151 |
-| `BCH/USD` | 151 |
-| `UNI/USD` | 151 |
-| `AAVE/USD` | 151 |
+| `BTC/USD` | 153 |
+| `ETH/USD` | 153 |
+| `SOL/USD` | 153 |
+| `AVAX/USD` | 153 |
+| `LINK/USD` | 153 |
+| `DOT/USD` | 153 |
+| `LTC/USD` | 153 |
+| `BCH/USD` | 153 |
+| `UNI/USD` | 153 |
+| `AAVE/USD` | 153 |
 
 ## Confidence-score distribution
 
 | Bucket | Count |
 |---|---|
-| `0.0-0.5` | 96 |
-| `0.5-0.65` | 48 |
+| `0.0-0.5` | 0 |
+| `0.5-0.65` | 0 |
 | `0.65-0.80` | 0 |
 | `0.80+` | 0 |
-| `null` | 1510 |
+| `null` | 1530 |
 
 ## Gate-decision distribution
 
 | Decision | Count |
 |---|---|
-| `UNKNOWN` | 1654 |
+| `UNKNOWN` | 1530 |
 
 ## Data-failure signature (latest workflow_health diagnostic_token_counts)
 
@@ -78,7 +76,7 @@
 
 | Field | Value |
 |---|---|
-| Last workflow run id | `52832938098` |
+| Last workflow run id | `53034809518` |
 | Last workflow run conclusion | `success` |
 | Last collector status | `SHADOW_COLLECTION_SKIPPED_NO_MARKET_DATA` |
 | Secrets status | `SECRETS_AVAILABLE` |
