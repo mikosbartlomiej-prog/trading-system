@@ -1,15 +1,15 @@
 # Replay entry-candidate discovery (v3.26.0)
 
-**Generated:** `2027-01-01T13:06:25.965434+00:00`
-**As of:** `2027-01-01T13:06:25.912383+00:00`
-**Git HEAD:** `7b5da4f9a6d20fa990d5e9fede6d5f71df1ba384`
+**Generated:** `2027-01-02T11:42:34.714689+00:00`
+**As of:** `2027-01-02T11:42:34.676512+00:00`
+**Git HEAD:** `ffda0c8ff2e735681822b12ab4e7b8e056874689`
 **Lookback days:** `7`
 **Snapshot dir:** `learning-loop/backfill_snapshots`
 
 ## Totals
 
 - Candidates (replay): **0**
-- Near-misses (within 15%): **0**
+- Near-misses (within 15%): **1**
 - Threshold crosses: **0**
 - (strategy, symbol) pairs scanned: **10**
 
@@ -32,7 +32,7 @@ These symbols have no cached bars at `learning-loop/backfill_snapshots`. Replay 
 |---|---|---|---|---|---|---|---|---|
 | `crypto-momentum` | `BTC/USD` | crypto | 5000 | 7 | 0 | 0 | 0 | OK |
 | `crypto-oversold-bounce` | `BTC/USD` | crypto | 5000 | 7 | 0 | 0 | 0 | OK |
-| `crypto-momentum` | `ETH/USD` | crypto | 5000 | 7 | 0 | 0 | 0 | OK |
+| `crypto-momentum` | `ETH/USD` | crypto | 5000 | 7 | 0 | 1 | 0 | OK |
 | `crypto-oversold-bounce` | `ETH/USD` | crypto | 5000 | 7 | 0 | 0 | 0 | OK |
 | `crypto-momentum` | `SOL/USD` | crypto | 5000 | 7 | 0 | 0 | 0 | OK |
 | `crypto-oversold-bounce` | `SOL/USD` | crypto | 5000 | 7 | 0 | 0 | 0 | OK |

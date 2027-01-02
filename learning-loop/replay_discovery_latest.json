@@ -1,7 +1,7 @@
 {
-  "as_of": "2027-01-01T13:06:25.912383+00:00",
-  "generated_at_iso": "2027-01-01T13:06:25.965434+00:00",
-  "git_head": "7b5da4f9a6d20fa990d5e9fede6d5f71df1ba384",
+  "as_of": "2027-01-02T11:42:34.676512+00:00",
+  "generated_at_iso": "2027-01-02T11:42:34.714689+00:00",
+  "git_head": "ffda0c8ff2e735681822b12ab4e7b8e056874689",
   "lookback_days": 7,
   "missing_snapshots": [
     "SPY",
@@ -45,7 +45,7 @@
       "candidate_records": [],
       "candidates": 0,
       "diagnostic": "OK",
-      "near_misses": 0,
+      "near_misses": 1,
       "strategy": "crypto-momentum",
       "symbol": "ETH/USD",
       "threshold_crosses": 0
@@ -165,7 +165,7 @@
   ],
   "totals": {
     "candidates": 0,
-    "near_misses": 0,
+    "near_misses": 1,
     "rows": 10,
     "threshold_crosses": 0
   },
